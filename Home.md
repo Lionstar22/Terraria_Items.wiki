@@ -2,4 +2,4 @@
 
 ### Here you can find any information about the Terraria Items Plugin
 
-[Accessories](url)
+[Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories-Page)
