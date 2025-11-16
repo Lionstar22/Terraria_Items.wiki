@@ -14,3 +14,4 @@ Combat:
 [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf)
 
 Misc:
+[Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
