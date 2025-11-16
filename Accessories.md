@@ -2,3 +2,4 @@ Accessories are equipable items that can provide various stat boosts to the play
 
 Movement Accessories:
 [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet)
+[Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Red-Balloon)
