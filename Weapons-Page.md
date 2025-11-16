@@ -1,1 +1,1 @@
-Wepaons
+Weapons
