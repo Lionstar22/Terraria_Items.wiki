@@ -5,3 +5,10 @@ Movement Accessories:
 [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon)
 [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle)
 [Neptunes Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell)
+
+Health:
+[Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration)
+
+Combat:
+
+Misc:
