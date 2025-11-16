@@ -2,10 +2,10 @@
 
 ### Here you can find any information about the Terraria Items Plugin
 
-[Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories-Page)
+[Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories)
 
-[Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors-Page)
+[Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors)
 
-[Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools-Page)
+[Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools)
 
-[Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons-Page)
+[Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)
