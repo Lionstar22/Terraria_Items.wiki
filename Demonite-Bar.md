@@ -1,4 +1,4 @@
-The Demonite Bar is a crafting material used in [Shadow Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Armor) and the Lights Bane
+The Demonite Bar is a crafting material used in [Shadow Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Armor) and the [Lights Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane)
 
 Recipie:
 
