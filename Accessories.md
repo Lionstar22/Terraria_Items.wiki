@@ -2,4 +2,6 @@
 
 Movement Accessories:
 [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet)
-[ Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon)
+[Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon)
+[Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle)
+[Neptunes Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell)
