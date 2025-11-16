@@ -2,4 +2,4 @@
 
 Movement Accessories:
 [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet)
-[Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Red-Balloon)
+[ Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon)
