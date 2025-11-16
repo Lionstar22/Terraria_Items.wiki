@@ -10,5 +10,6 @@ Health:
 [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration)
 
 Combat:
+[Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield)
 
 Misc:
