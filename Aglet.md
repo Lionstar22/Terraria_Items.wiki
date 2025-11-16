@@ -1,1 +1,1 @@
-Aglet
+The Aglet is an accessory that increases the player's movement speed.
