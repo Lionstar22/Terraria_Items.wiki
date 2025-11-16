@@ -1,4 +1,4 @@
-The Lights Bane is a sword made from [Demonite Dars](https://github.com/CarsonWebb/Terraria_Items/wiki/Demonite-Bar), that does 6 damage on a normal hit, and has a purple slash attack that does 10 damage that appears 4 blocks infront of the player.
+The Lights Bane is a sword made from [Demonite Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Demonite-Bar), that does 6 damage on a normal hit, and has a purple slash attack that does 10 damage that appears 4 blocks infront of the player.
 
 Recipie:
 
