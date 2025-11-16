@@ -11,5 +11,6 @@ Health:
 
 Combat:
 [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield)
+[Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf)
 
 Misc:
