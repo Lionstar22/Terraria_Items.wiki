@@ -2,6 +2,8 @@
 
 ### Here you can find any information about the Terraria Items Plugin
 
+This plugin aims to add a varity of items from both Terraria and the Terraria Calamity Mod into Minecraft! This has been a passion project primarily focused on fun so not all items are going to be balanced.
+
 [Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories)
 
 [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors)
