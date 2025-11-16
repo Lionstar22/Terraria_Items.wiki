@@ -6,6 +6,8 @@
 
 [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors)
 
+[Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials)
+
 [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools)
 
 [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)
