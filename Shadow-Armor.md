@@ -1,6 +1,6 @@
 Shadow Armor is crafted using Demonite Bars has an armor rating equivilant to diamond. Its set bonus gives the player a 50% increase in walking speed.
 
-Recipies:
+Recipes:
 
 <img width="603" height="285" alt="2025-11-16_14 01 00" src="https://github.com/user-attachments/assets/0b5c5b2f-cb4e-47d7-af4a-1f90df991bbb" />
 
