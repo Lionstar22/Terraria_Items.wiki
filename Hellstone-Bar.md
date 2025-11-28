@@ -1,4 +1,4 @@
-Crafting Material made from [Hellstone](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone) in the Hellforge.
+Crafting Material made from [Hellstone](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone) in the [Hellforge](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellforge).
 
 Recipie:
 
