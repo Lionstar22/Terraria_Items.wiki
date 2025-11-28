@@ -13,3 +13,5 @@ This plugin aims to add a varity of items from both Terraria and the Terraria Ca
 [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools)
 
 [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)
+
+[Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks)
