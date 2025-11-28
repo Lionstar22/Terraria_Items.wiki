@@ -6,4 +6,4 @@ Recipe:
 
 Used in:
 
-Hellforge
+[Hellforge](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellforge)
