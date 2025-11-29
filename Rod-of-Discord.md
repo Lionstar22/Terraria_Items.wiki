@@ -1,4 +1,4 @@
-On use the Rod of Discord teleports the player to whichever block they are looking at within 150 blocks. If used too frequently then it applies damage.
+CURRENTLY BROKEN! On use the Rod of Discord teleports the player to whichever block they are looking at within 150 blocks. If used too frequently then it applies damage.
 
 Recipe:
 
