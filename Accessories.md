@@ -18,3 +18,4 @@ Misc:
 [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull)
 [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar)
 [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold)
+[Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock)
