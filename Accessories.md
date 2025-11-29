@@ -17,3 +17,4 @@ Misc:
 [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
 [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull)
 [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar)
+[Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold)
