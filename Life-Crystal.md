@@ -1,4 +1,4 @@
-On use the Life Crystal permanently increases player healt by 2 up to a max of 40.
+On use the Life Crystal permanently increases player healt by 2 up to a max of 40. It is made using [Rubies](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby).
 
 Recipe:
 
