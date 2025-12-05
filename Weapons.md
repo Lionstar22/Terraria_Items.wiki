@@ -2,7 +2,7 @@ Swords:
 [Lights Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane)
 [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano)
 [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur)
-
+[Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass)
 
 Bows:
 [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury)
