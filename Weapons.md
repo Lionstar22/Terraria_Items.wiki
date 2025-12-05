@@ -10,3 +10,4 @@ Bows:
 [Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater)
 
 Misc:
+[Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
