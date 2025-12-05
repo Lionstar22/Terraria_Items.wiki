@@ -1,4 +1,4 @@
-The Hallowed Repeater is a fast firing crossbow made from [Hallowed Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Bar) that converts regual arrows into spectral arrows.
+The Hallowed Repeater is a fast firing crossbow made from [Hallowed Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Bar) that converts regular arrows into spectral arrows.
 
 Recipe:
 
