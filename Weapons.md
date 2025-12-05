@@ -5,3 +5,4 @@ Swords:
 
 Bows:
 [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury)
+[Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater)
