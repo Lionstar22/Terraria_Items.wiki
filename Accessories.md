@@ -12,6 +12,7 @@ Health:
 Combat:
 [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield)
 [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf)
+[Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle)
 
 Misc:
 [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
