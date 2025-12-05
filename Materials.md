@@ -8,5 +8,6 @@ Misc:
 [Ruby](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby)
 [Hellstone](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone)
 [Soul of Fright](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Fright)
-
+[Soul of Sight](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Sight)
+[Soul of Might](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Might)
 
