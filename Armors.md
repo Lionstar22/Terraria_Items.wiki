@@ -3,6 +3,7 @@ Armors give custom effects and abilities when the player has all of the same arm
 Armors:
 [Shadow Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Armor)
 [Molten Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Armor)
+[Hallowed Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Armor)
 
 Elytras:
 [Shadow Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Elytra)
