@@ -1,7 +1,7 @@
 Tools can be used by right clicking while in the hand.
 
 Mining Tools:
-
+[Pickaxe Axe](https://github.com/CarsonWebb/Terraria_Items/wiki/Pickaxe-Axe)
 
 Movement Tools:
 [Magic Mirror](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Mirror)
