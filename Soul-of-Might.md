@@ -4,4 +4,4 @@ The Soul of Mright is a [Material](https://github.com/CarsonWebb/Terraria_Items/
 
 Used in:
 
-2025-12-05_17 15 54
+<img width="593" height="284" alt="2025-12-05_17 15 54" src="https://github.com/user-attachments/assets/dd7ce11e-5135-4f86-8c29-6e40f6d9cf22" />
