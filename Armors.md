@@ -8,3 +8,4 @@ Armors:
 Elytras:
 [Shadow Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Elytra)
 [Molten Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Elytra)
+[Hallowed Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Elytra)
