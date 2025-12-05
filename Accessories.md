@@ -13,6 +13,8 @@ Combat:
 [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield)
 [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf)
 [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle)
+[Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem)
+[Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem)
 
 Misc:
 [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
