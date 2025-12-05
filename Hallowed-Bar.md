@@ -1,4 +1,4 @@
-The Hallowed Bar is a [Material](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) used in crafting Hallowed weapons, tools, and armor.
+The Hallowed Bar is a [Material](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) crafted from Souls of [Might](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Might),[Fright](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Fright), and [Sight](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Sight) used in crafting Hallowed weapons, tools, and armor.
 
 Shapeless Recipe:
 
