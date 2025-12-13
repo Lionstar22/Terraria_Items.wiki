@@ -6,6 +6,8 @@ This plugin aims to add a varity of items from both Terraria and the Terraria Ca
 
 [Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories)
 
+[Ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo)
+
 [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors)
 
 [Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials)
