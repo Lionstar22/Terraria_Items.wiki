@@ -19,3 +19,4 @@ Guns:
 [Megashark](https://github.com/CarsonWebb/Terraria_Items/wiki/Megashark)
 [Sniper Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sniper-Rifle)
 [Needler](https://github.com/CarsonWebb/Terraria_Items/wiki/Needler)
+[Shotgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Shotgun)
