@@ -17,3 +17,4 @@ Guns:
 [Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster)
 [Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark)
 [Megashark](https://github.com/CarsonWebb/Terraria_Items/wiki/Megashark)
+[Sniper Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sniper-Rifle)
