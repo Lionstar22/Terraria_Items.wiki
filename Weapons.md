@@ -24,3 +24,4 @@ Guns:
 Magic:
 [Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff)
 [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff)
+[Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff)
