@@ -1,4 +1,4 @@
-The Needleris a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons/_edit) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). The Needler converts bullets into poison darts.
+The Needler is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons/_edit) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). The Needler converts bullets into poison darts.
 
 Recipe:
 
