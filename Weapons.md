@@ -22,3 +22,4 @@ Guns:
 [Shotgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Shotgun)
 
 Magic:
+[Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff)
