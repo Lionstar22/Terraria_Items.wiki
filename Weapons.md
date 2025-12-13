@@ -13,3 +13,4 @@ Misc:
 [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
 
 Guns:
+[Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun)
