@@ -11,3 +11,5 @@ Bows:
 
 Misc:
 [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
+
+Guns:
