@@ -4,6 +4,7 @@ Swords:
 [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur)
 [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass)
 [Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade)
+[Christmas Tree Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Christmas-Tree-Sword)
 
 Bows:
 [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury)
