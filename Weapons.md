@@ -26,3 +26,5 @@ Magic:
 [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff)
 [Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff)
 [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt)
+[Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff)
+[Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun)
