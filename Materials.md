@@ -11,4 +11,4 @@ Misc:
 [Soul of Fright](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Fright)
 [Soul of Sight](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Sight)
 [Soul of Might](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Might)
-
+[Fallen Star](https://github.com/CarsonWebb/Terraria_Items/wiki/Fallen-Star)
