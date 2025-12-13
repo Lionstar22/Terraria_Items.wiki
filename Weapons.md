@@ -15,3 +15,4 @@ Misc:
 Guns:
 [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun)
 [Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster)
+[Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark)
