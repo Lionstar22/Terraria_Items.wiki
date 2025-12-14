@@ -12,3 +12,4 @@ Misc:
 [Cosmolight](https://github.com/CarsonWebb/Terraria_Items/wiki/Cosmolight)
 [Life Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Life-Crystal)
 [Mana Crystals](https://github.com/CarsonWebb/Terraria_Items/wiki/Mana-Crystal)
+[Torrential Tear](https://github.com/CarsonWebb/Terraria_Items/wiki/Torrential-Tear)
