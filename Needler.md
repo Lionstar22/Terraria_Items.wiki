@@ -2,4 +2,4 @@ The Needler is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weap
 
 Recipe:
 
-<img width="595" height="284" alt="2025-12-12_23 34 41" src="https://github.com/user-attachments/assets/529369f7-7842-4f1e-b024-392dd4493996" />
+<img width="602" height="288" alt="2025-12-14_11 08 20" src="https://github.com/user-attachments/assets/3f0a779b-91fa-424f-8ab3-3e226b806266" />
