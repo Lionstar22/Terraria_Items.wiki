@@ -17,6 +17,7 @@ Combat:
 [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem)
 
 Misc:
+[Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil)
 [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
 [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull)
 [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar)
