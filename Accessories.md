@@ -24,3 +24,4 @@ Misc:
 [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold)
 [Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock)
 [Vitamins](https://github.com/CarsonWebb/Terraria_Items/wiki/Vitamins)
+[Night Vision Goggles](https://github.com/CarsonWebb/Terraria_Items/wiki/Night-Vision-Goggles)
