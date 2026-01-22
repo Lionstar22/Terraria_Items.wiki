@@ -15,6 +15,7 @@ Combat:
 [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle)
 [Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem)
 [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem)
+[Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem)
 
 Misc:
 [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil)
