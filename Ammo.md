@@ -6,3 +6,4 @@ Ammo is consumed from left to right, from the hotbar, then in the inventory, in 
 Bullets:
 [Musket Ball](https://github.com/CarsonWebb/Terraria_Items/wiki/Musket-Ball)
 [Exploding Bullet](https://github.com/CarsonWebb/Terraria_Items/wiki/Exploding-Bullet)
+[Bubonic Round](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubonic-Round)
