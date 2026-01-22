@@ -1,4 +1,4 @@
- NOT FUNCTIONAL The Cloud in a Bottle is an accessory that allows the player to double jump.
+The Cloud in a Bottle is an accessory that allows the player to double jump.
 
 It is obtained by right clicking with a bottle in between Y levels 180 and 200.
 
