@@ -11,9 +11,6 @@ Bows:
 [Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow)
 [Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater)
 
-Misc:
-[Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
-
 Guns:
 [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun)
 [Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster)
@@ -30,3 +27,6 @@ Magic:
 [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt)
 [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff)
 [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun)
+
+Misc:
+[Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
