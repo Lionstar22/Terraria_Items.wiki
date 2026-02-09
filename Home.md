@@ -17,3 +17,5 @@ This plugin aims to add a varity of items from both Terraria and the Terraria Ca
 [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)
 
 [Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks)
+
+[Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates)
