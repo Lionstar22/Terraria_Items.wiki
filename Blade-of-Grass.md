@@ -1,4 +1,4 @@
-The Blade of Grass is a sword([weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)) that shoots a leaf projectile, and has a 25% chance to poison enimies.
+The Blade of Grass is a sword([weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)) that shoots a leaf projectile, and has a 25% chance to poison enemies.
 
 Recipe:
 
