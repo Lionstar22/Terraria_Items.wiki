@@ -6,6 +6,7 @@ Movement Accessories:
 [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle)
 [Neptunes Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell)
 [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind)
+[Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle)
 
 Health:
 [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration)
@@ -20,6 +21,7 @@ Combat:
 
 Misc:
 [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil)
+[Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel)
 [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
 [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull)
 [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar)
