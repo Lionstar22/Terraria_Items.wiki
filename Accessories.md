@@ -7,6 +7,9 @@ Movement Accessories:
 [Neptunes Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell)
 [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind)
 [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle)
+[Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper)
+[Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle)
+[Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle)
 
 Health:
 [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration)
