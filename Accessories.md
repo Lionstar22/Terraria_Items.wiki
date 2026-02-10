@@ -1,4 +1,4 @@
-### Accessories are equipable items that can provide various stat boosts to the player, including defense, damage, and special abilities. Accessories have to be activated, by shift right clicking, while in the inventory for the player to gain its effects. A player can only have 5 accessories activated at once.
+### Accessories are equipable items that can provide various stat boosts to the player, including defense, damage, and special abilities. Accessories must be in the Accessories Inventory for the player to gain its effects. This can be opened with /ti A player can only have 5 accessories activated at once.
 
 Movement Accessories:
 [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet)
