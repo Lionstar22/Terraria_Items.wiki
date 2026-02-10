@@ -1,4 +1,4 @@
-The Exploding Bullet is an [ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo) for guns that explodes on contact with enities and blocks, and deals 3 damage.
+The Exploding Bullet is an [ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo) for guns that explodes on contact with entities and blocks, and deals 3 damage.
 
 Shapeless Recipe:
 
