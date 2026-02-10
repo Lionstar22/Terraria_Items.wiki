@@ -1,4 +1,4 @@
-The Water Bolt is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots an water bolt that pierces enemies and bounces off blocks.
+The Water Bolt is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots a water bolt that pierces enemies and bounces off blocks.
 
 Recipe:
 
