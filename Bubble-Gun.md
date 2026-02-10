@@ -1,4 +1,4 @@
-The Icicle Staff is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that rapidly shoots out bubbles.
+The Bubble Gun is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that rapidly shoots out bubbles.
 
 Recipe:
 
