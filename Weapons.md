@@ -24,6 +24,7 @@ Guns:
 Magic:
 [Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff)
 [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff)
+[Thunder Zapper](https://github.com/CarsonWebb/Terraria_Items/wiki/Thunder-Zapper)
 [Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff)
 [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt)
 [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff)
