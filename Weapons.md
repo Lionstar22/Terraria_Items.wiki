@@ -1,5 +1,6 @@
 Swords:
 [Lights Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane)
+[Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword)
 [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano)
 [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur)
 [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass)
