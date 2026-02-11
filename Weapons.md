@@ -3,6 +3,7 @@ Swords:
 [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword)
 [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano)
 [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade)
+[Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury)
 [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur)
 [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass)
 [Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade)
