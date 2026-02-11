@@ -32,3 +32,4 @@ Magic:
 
 Misc:
 [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
+[Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon)
