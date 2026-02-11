@@ -1,4 +1,4 @@
-The Shotgun is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons/_edit) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). The shotgun shoots  five bullets from one.
+The Shotgun is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons/_edit) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). The shotgun shoots  five bullets but only consumes 1 bullet.
 
 Recipe:
 
