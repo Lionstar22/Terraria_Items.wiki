@@ -13,6 +13,7 @@ Bows:
 
 Guns:
 [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun)
+[Boomstick](https://github.com/CarsonWebb/Terraria_Items/wiki/Boomstick)
 [Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster)
 [Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark)
 [Megashark](https://github.com/CarsonWebb/Terraria_Items/wiki/Megashark)
