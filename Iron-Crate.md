@@ -2,8 +2,8 @@ Iron Crates can be fished up from any biome/body of water and contain the follow
 
 | Item        | Amount      | Chance |
 | ----------- | ----------- | ------ |
-| [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) or [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle)     | 1       | 5%   |
-| Raw Copper and Raw Iron   | 4-15       | 14%   |
-| Copper Ingot and Iron Ingot  | 2-5       | 11%   |
-| Potion of (Fire Res, Swiftness, Night Vision, or Watter Breathing)  | 1       | 14%   |
-| Potion of Healing  | 1       | 20%   |
+| [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) or [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle)     | 1       | 7%   |
+| Raw Gold and Raw Iron   | 12-21       | 16%   |
+| Gold Ingot and Iron Ingot  | 4-7       | 20%   |
+| Potion of (Fire Res, Strength, Night Vision, or Regeneration)  | 1       | 25%   |
+| Potion of Healing  | 1       | 50%   |
