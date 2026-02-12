@@ -1,4 +1,4 @@
-Oasis Crates can be fished up when the player is above 175 blocks regardless of biome.
+Sky Crates can be fished up when the player is above 175 blocks regardless of biome.
 
 | Item        | Amount      | Chance |
 | ----------- | ----------- | ------ |
