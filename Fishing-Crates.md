@@ -1,4 +1,4 @@
-Fishing crates have a flat 5% chance of being fished up regardless of luck of the sea. Certain crates can only be fished up in certain biomes.
+Fishing crates have a flat 5% chance of being fished up regardless of luck of the sea. Certain crates can only be fished up in certain biomes. Crates can be right clicked to open and drops the contents on the ground.
 
 Any Biome:
 [Wooden Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Wooden-Crate)
