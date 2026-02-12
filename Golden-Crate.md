@@ -2,8 +2,9 @@ Golden Crates can be fished up from any biome/body of water and contain the foll
 
 | Item        | Amount      | Chance |
 | ----------- | ----------- | ------ |
-| [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) or [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle)     | 1       | 7%   |
-| Raw Gold and Raw Iron   | 12-21       | 16%   |
-| Gold Ingot and Iron Ingot  | 4-7       | 20%   |
-| Potion of (Fire Res, Strength, Night Vision, or Regeneration)  | 1       | 25%   |
-| Potion of Healing  | 1       | 50%   |
+| [Life Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Life-Crystal)      | 1       | 13%   |
+| Raw Gold and Lapis   | 25-34      | 20%   |
+| Diamond and Iron Ingot  | 8-11       | 27%   |
+| Potion of (Long Fire Res, Luck, Long Night Vision, or Long Invisibility)  | 1       | 33%   |
+| Potion of Healing 2  | 1       | 50%   |
+| [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword)  | 1       | 10%   |
