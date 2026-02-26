@@ -2,4 +2,4 @@ The Meteor Staff is a magic [weapon](https://github.com/CarsonWebb/Terraria_Item
 
 Recipe:
 
-<img width="602" height="286" alt="2025-12-13_10 55 51" src="https://github.com/user-attachments/assets/93275f00-46c7-4e2b-b8e1-08eb68b4acec" />
+<img width="592" height="283" alt="2026-02-25_20 19 38" src="https://github.com/user-attachments/assets/b3e337b5-6df0-4d8f-bcd1-f96aced3609b" />
