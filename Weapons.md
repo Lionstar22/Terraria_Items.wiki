@@ -33,6 +33,7 @@ Magic:
 [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff)
 [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun)
 [Magic Harp](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Harp)
+[Crystal Storm](https://github.com/CarsonWebb/Terraria_Items/wiki/Crystal-Storm)
 
 Misc:
 [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
