@@ -32,6 +32,7 @@ Magic:
 [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt)
 [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff)
 [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun)
+[Magic Harp](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Harp)
 
 Misc:
 [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
