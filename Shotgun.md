@@ -2,4 +2,4 @@ The Shotgun is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weap
 
 Recipe:
 
-<img width="599" height="286" alt="2025-12-12_23 37 26" src="https://github.com/user-attachments/assets/142b6bc8-7ffb-4b18-a111-8a358f12615e" />
+<img width="591" height="282" alt="2026-02-25_20 18 16" src="https://github.com/user-attachments/assets/cbae1565-9104-44e8-ae14-aa6c9603b20f" />
