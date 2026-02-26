@@ -1,4 +1,4 @@
-### Accessories are equipable items that can provide various stat boosts to the player, including defense, damage, and special abilities. Accessories must be in the Accessories Inventory for the player to gain its effects. This can be opened with /ti A player can only have 5 accessories activated at once.
+### Accessories are equipable items that can provide various stat boosts to the player, including defense, damage, and special abilities. Accessories must be in the Accessories Inventory for the player to gain its effects. This can be opened with /ti accessory. A player can only have 5 accessories activated at once.
 
 <img width="877" height="652" alt="2026-02-10_19 30 07" src="https://github.com/user-attachments/assets/4928d10d-2f94-4a8c-ae1f-aa5152e3cb3e" />
 
