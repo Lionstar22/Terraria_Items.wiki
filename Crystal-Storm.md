@@ -1,4 +1,4 @@
-The Crystal Storm is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out crystals that bound infinitely.
+The Crystal Storm is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out crystals that bounce infinitely.
 
 Recipe:
 
