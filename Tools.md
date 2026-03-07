@@ -10,6 +10,7 @@ Movement Tools:
 
 Summons:
 [Mechanical Egg](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Egg)
+[Mechanical Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Skull)
 
 Misc:
 [Cosmolight](https://github.com/CarsonWebb/Terraria_Items/wiki/Cosmolight)
