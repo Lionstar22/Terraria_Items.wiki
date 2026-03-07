@@ -1,0 +1,1 @@
+The Mechanical Wither is a boss summoned in the Nether with a 
