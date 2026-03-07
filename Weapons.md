@@ -12,6 +12,7 @@ Swords:
 Bows:
 [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury)
 [Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow)
+[Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow)
 [Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater)
 
 Guns:
