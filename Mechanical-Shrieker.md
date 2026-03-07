@@ -1,4 +1,4 @@
-The Mechanical Shrieker is used to summon the Mechanical Warden in the Overworld.
+The Mechanical Shrieker is used to summon the [Mechanical Warden](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Warden) in the Overworld.
 
 Recipe:
 
