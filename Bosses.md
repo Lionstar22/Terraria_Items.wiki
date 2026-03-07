@@ -1,0 +1,1 @@
+Bosses are upgraded versions of vanilla bosses.
