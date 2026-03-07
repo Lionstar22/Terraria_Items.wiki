@@ -21,3 +21,5 @@ This plugin aims to add a varity of items from both Terraria and the Terraria Ca
 [Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates)
 
 [Vanity](https://github.com/CarsonWebb/Terraria_Items/wiki/Vanity)
+
+[Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses)
