@@ -8,6 +8,9 @@ Movement Tools:
 [Momentum Capacitor](https://github.com/CarsonWebb/Terraria_Items/wiki/Momentum-Capacitor)
 [Rod of Discord](https://github.com/CarsonWebb/Terraria_Items/wiki/Rod-of-Discord)
 
+Summons:
+[Mechanical Egg](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Egg)
+
 Misc:
 [Cosmolight](https://github.com/CarsonWebb/Terraria_Items/wiki/Cosmolight)
 [Life Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Life-Crystal)
