@@ -1,37 +1,55 @@
-### Accessories are equipable items that can provide various stat boosts to the player, including defense, damage, and special abilities. Accessories must be in the Accessories Inventory for the player to gain its effects. This can be opened with /ti accessory. A player can only have 5 accessories activated at once.
+# Accessories
 
-<img width="877" height="652" alt="2026-02-10_19 30 07" src="https://github.com/user-attachments/assets/4928d10d-2f94-4a8c-ae1f-aa5152e3cb3e" />
+Accessories are equippable items that provide various stat boosts, including defense, damage, 
+and special abilities. To gain their effects, accessories must be placed in the **Accessories Inventory**, 
+which can be opened with `/ti accessory`.
 
 
-Movement Accessories:
-[Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet)
-[Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon)
-[Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle)
-[Neptunes Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell)
-[Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind)
-[Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle)
-[Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper)
-[Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle)
-[Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle)
+<img width="877" height="652" alt="Accessories Inventory Screenshot" src="https://github.com/user-attachments/assets/4928d10d-2f94-4a8c-ae1f-aa5152e3cb3e" />
 
-Health:
-[Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration)
+---
 
-Combat:
-[Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield)
-[Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf)
-[Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle)
-[Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem)
-[Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem)
-[Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem)
+## Movement
 
-Misc:
-[Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil)
-[Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel)
-[Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe)
-[Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull)
-[Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar)
-[Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold)
-[Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock)
-[Vitamins](https://github.com/CarsonWebb/Terraria_Items/wiki/Vitamins)
-[Night Vision Goggles](https://github.com/CarsonWebb/Terraria_Items/wiki/Night-Vision-Goggles)
+| Accessory | Description |
+|-----------|-------------|
+| [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) | Provides speed boost|
+| [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon) |Provides jump boost |
+| [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |
+| [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|
+| [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind) | Provides speed boost|
+| [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |
+| [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |
+| [Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle) | Allows for double jump|
+| [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle) |Allows for double jump |
+
+## Health
+
+| Accessory | Description |
+|-----------|-------------|
+| [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration) |Grants health regeneration |
+
+## Combat
+
+| Accessory | Description |
+|-----------|-------------|
+| [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield) |Provides knockback immunity |
+| [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf) | Grants bonus melee damage and a dodge|
+| [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle) | Provides damage reduction|
+| [Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem) | Grants bonus melee damage|
+| [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem) | Grants bonus ranged damage|
+| [Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem) |Grants bonus magic damage |
+
+## Misc
+
+| Accessory | Description |
+|-----------|-------------|
+| [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |
+| [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |
+| [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|
+| [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull) |Prevents fire damage |
+| [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar) | Grants poison immunity|
+| [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold) |Grants darkness and blindess immunity |
+| [Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock) |Grants slowness immunity |
+| [Vitamins](https://github.com/CarsonWebb/Terraria_Items/wiki/Vitamins) | Grants weakness immunity|
+| [Night Vision Goggles](https://github.com/CarsonWebb/Terraria_Items/wiki/Night-Vision-Goggles) |Grants night vision |
