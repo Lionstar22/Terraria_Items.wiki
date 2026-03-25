@@ -1,25 +1,23 @@
-# Welcome to the Terraria_Items wiki!
+# 🌳Terraria Items Wiki⛏️
 
-### Here you can find any information about the Terraria Items Plugin
+Welcome! This wiki covers everything you need to know about the **Terraria Items** plugin — 
+a passion project that brings items from Terraria and the Terraria Calamity Mod into Minecraft.
 
-This plugin aims to add a varity of items from both Terraria and the Terraria Calamity Mod into Minecraft! This has been a passion project primarily focused on fun so not all items are going to be balanced.
+> ⚠️ **Note:** Not all items are balanced — this plugin is focused on fun!
 
-[Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories)
+---
 
-[Ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo)
+## 📖 Contents
 
-[Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors)
-
-[Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials)
-
-[Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools)
-
-[Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons)
-
-[Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks)
-
-[Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates)
-
-[Vanity](https://github.com/CarsonWebb/Terraria_Items/wiki/Vanity)
-
-[Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses)
+| Category | Description |
+|----------|-------------|
+| [Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories) | Equippable items that provide buffs and bonuses |
+| [Ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo) | Projectiles for ranged weapons |
+| [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors) | Armor sets |
+| [Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) | Crafting ingredients and resources |
+| [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) | Utility items |
+| [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) | Melee, Ranged, and Magic weapons |
+| [Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks) | Placeable blocks |
+| [Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates) | Loot crates obtained through fishing |
+| [Vanity](https://github.com/CarsonWebb/Terraria_Items/wiki/Vanity) | Vanity System and vanity items|
+| [Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses) | Bosses and their drops |
