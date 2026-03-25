@@ -7,7 +7,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 
 ---
 
-## 📖 Contents
+## Contents
 
 | Category | Description |
 |----------|-------------|
