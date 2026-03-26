@@ -1,13 +1,25 @@
-Fishing crates have a flat 5% chance of being fished up regardless of luck of the sea. Certain crates can only be fished up in certain biomes. Crates can be right clicked to open and drops the contents on the ground.
+Fishing crates have a flat **5% chance** of being fished up, regardless of Luck of the Sea. 
+Certain crates can only be fished up in specific biomes. Crates can be right-clicked to open, 
+dropping their contents on the ground.
 
-Any Biome:
-[Wooden Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Wooden-Crate)
-[Iron Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Iron-Crate)
-[Golden Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Golden-Crate)
+---
 
-Biome Crates:
-[Oasis Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Oasis-Crate)
-[Frozen Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Frozen-Crate)
-[Ocean Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Ocean-Crate)
-[Sky Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Sky-Crate)
-[Jungle Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Jungle-Crate)
+## Any Biome
+
+| Crate |
+|-------|
+| [Wooden Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Wooden-Crate) | 
+| [Iron Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Iron-Crate) | 
+| [Golden Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Golden-Crate) | 
+
+
+
+## Biome Crates
+
+| Crate | Biomes |
+|-------|-------------|
+| [Oasis Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Oasis-Crate) |Desert Biomes |
+| [Frozen Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Frozen-Crate) |Snowy Biomes |
+| [Ocean Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Ocean-Crate) | Ocean Biomes|
+| [Sky Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Sky-Crate) |Above Y= 175|
+| [Jungle Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Jungle-Crate) |Jungle Biomes |
