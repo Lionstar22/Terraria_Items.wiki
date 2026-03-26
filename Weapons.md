@@ -25,7 +25,7 @@
 <details>
 <summary><h2>Ranger</h2></summary>
 
-## Pre-Hardmode Ranger
+### Pre-Hardmode Ranger
 | Weapon | 
 |--------|
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | 
@@ -36,7 +36,7 @@
 | [Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark) | 
 | [Needler](https://github.com/CarsonWebb/Terraria_Items/wiki/Needler) | 
 
-## Hardmode Ranger
+### Hardmode Ranger
 | Weapon |
 |--------|
 |[Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow) | 
@@ -51,7 +51,7 @@
 <details>
 <summary><h2>Magic</h2></summary>
 
-## Pre-Hardmode Magic
+### Pre-Hardmode Magic
 | Weapon |
 |--------|
 | [Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff) | 
@@ -60,7 +60,7 @@
 | [Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff) | 
 | [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt) | 
 
-## Hardmode Magic
+### Hardmode Magic
 | Weapon | 
 |--------|
 | [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff) | 
@@ -72,7 +72,7 @@
 <details>
 <summary><h2>Misc</h2></summary>
 
-## Misc
+### Misc
 | Weapon |
 |--------|
 | [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) | 
