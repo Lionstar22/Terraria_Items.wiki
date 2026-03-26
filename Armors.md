@@ -1,12 +1,26 @@
-Armors give custom effects and abilities when the player has all of the same armor type equipped, giving a set bonus. Armors are unable to be enchanted and do not have durability.
+Armors may grant custom effects and abilities when the player has a complete matching set equipped, 
+providing a **set bonus**. Armors cannot be enchanted and have no durability.
 
-Armors:
-[Cactus Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Cactus-Armor)
-[Shadow Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Armor)
-[Molten Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Armor)
-[Hallowed Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Armor)
+---
 
-Elytras:
-[Shadow Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Elytra)
-[Molten Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Elytra)
-[Hallowed Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Elytra)
+## Pre-Hardmode
+
+| Armor | Class |
+|-------|-------------|
+| [Cactus Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Cactus-Armor) | Any|
+| [Shadow Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Armor) | Any |
+| [Molten Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Armor) | Melee |
+
+## Hardmode
+
+| Armor | Class |
+|-------|-------------|
+| [Hallowed Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Armor) |Any |
+
+## Elytras
+
+| Elytra |
+|--------|
+| [Shadow Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Elytra) | 
+| [Molten Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Elytra) | 
+| [Hallowed Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Elytra) | 
