@@ -1,2 +1,3 @@
-Crafting Stations:
-[Hellforge](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellforge)
+| Crafting Station | Type |
+|-------|-------------|
+|[Hellforge](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellforge)|Furnace|
