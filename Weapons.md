@@ -1,43 +1,78 @@
-Swords:
-[Lights Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane)
-[Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword)
-[Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano)
-[Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade)
-[Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury)
-[Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur)
-[Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass)
-[Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade)
-[Christmas Tree Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Christmas-Tree-Sword)
+<details>
+<summary><h2> Melee </h2></summary>
+## Pre-Hardmode Melee
+| Weapon | Description |
+|--------|-------------|
+| [Light's Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane) | |
+| [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword) | |
+| [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano) | |
+| [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) | |
+| [Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury) | |
+| [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass) | |
+| [Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade) | |
 
-Bows:
-[Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury)
-[Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow)
-[Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow)
-[Pulse Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Pulse-Bow)
-[Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater)
 
-Guns:
-[Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun)
-[Boomstick](https://github.com/CarsonWebb/Terraria_Items/wiki/Boomstick)
-[Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster)
-[Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark)
-[Megashark](https://github.com/CarsonWebb/Terraria_Items/wiki/Megashark)
-[Sniper Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sniper-Rifle)
-[Needler](https://github.com/CarsonWebb/Terraria_Items/wiki/Needler)
-[Shotgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Shotgun)
-[Onyx Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Onyx-Blaster)
+## Hardmode Melee
+| Weapon | Description |
+|--------|-------------|
+| [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur) | |
+| [Christmas Tree Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Christmas-Tree-Sword) | |
 
-Magic:
-[Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff)
-[Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff)
-[Thunder Zapper](https://github.com/CarsonWebb/Terraria_Items/wiki/Thunder-Zapper)
-[Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff)
-[Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt)
-[Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff)
-[Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun)
-[Magic Harp](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Harp)
-[Crystal Storm](https://github.com/CarsonWebb/Terraria_Items/wiki/Crystal-Storm)
+</details>
 
-Misc:
-[Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe)
-[Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon)
+<details>
+<summary><h2>Ranger</h2></summary>
+## Pre-Hardmode Ranger
+
+| Weapon | Description |
+|--------|-------------|
+| [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | |
+| [Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow) | |
+| [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun) | |
+| [Boomstick](https://github.com/CarsonWebb/Terraria_Items/wiki/Boomstick) | |
+| [Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster) | |
+| [Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark) | |
+| [Needler](https://github.com/CarsonWebb/Terraria_Items/wiki/Needler) | |
+
+## Hardmode Ranger
+| Weapon | Description |
+|--------|-------------|
+|[Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow) | |
+| [Pulse Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Pulse-Bow) | |
+| [Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater) | |
+| [Megashark](https://github.com/CarsonWebb/Terraria_Items/wiki/Megashark) | |
+| [Sniper Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sniper-Rifle) | |
+| [Shotgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Shotgun) | |
+| [Onyx Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Onyx-Blaster) | |
+</details>
+
+<details>
+<summary><h2>Magic</h2></summary>
+## Pre-Hardmode Magic
+
+| Weapon | Description |
+|--------|-------------|
+| [Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff) | |
+| [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff) | |
+| [Thunder Zapper](https://github.com/CarsonWebb/Terraria_Items/wiki/Thunder-Zapper) | |
+| [Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff) | |
+| [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt) | |
+
+## Hardmode Magic
+| Weapon | Description |
+|--------|-------------|
+| [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff) | |
+| [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun) | |
+| [Magic Harp](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Harp) | |
+| [Crystal Storm](https://github.com/CarsonWebb/Terraria_Items/wiki/Crystal-Storm) | |
+</details>
+
+<details>
+<summary><h2>Misc</h2></summary>
+## Misc
+| Weapon | Description |
+|--------|-------------|
+| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) | |
+| [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | |
+
+</details>
