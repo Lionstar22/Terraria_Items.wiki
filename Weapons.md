@@ -2,7 +2,7 @@
 <details>
 <summary><h2> Melee </h2></summary>
 
-## Pre-Hardmode Melee
+### Pre-Hardmode Melee
 | Weapon |
 |--------|
 | [Light's Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane) | 
@@ -14,7 +14,7 @@
 | [Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade) | 
 
 
-## Hardmode Melee
+### Hardmode Melee
 | Weapon | 
 |--------|
 | [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur) | 
