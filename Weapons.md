@@ -1,5 +1,6 @@
 <details>
 <summary><h2> Melee </h2></summary>
+
 ## Pre-Hardmode Melee
 | Weapon | Description |
 |--------|-------------|
@@ -22,8 +23,8 @@
 
 <details>
 <summary><h2>Ranger</h2></summary>
-## Pre-Hardmode Ranger
 
+## Pre-Hardmode Ranger
 | Weapon | Description |
 |--------|-------------|
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | |
@@ -48,8 +49,8 @@
 
 <details>
 <summary><h2>Magic</h2></summary>
-## Pre-Hardmode Magic
 
+## Pre-Hardmode Magic
 | Weapon | Description |
 |--------|-------------|
 | [Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff) | |
@@ -69,6 +70,7 @@
 
 <details>
 <summary><h2>Misc</h2></summary>
+
 ## Misc
 | Weapon | Description |
 |--------|-------------|
