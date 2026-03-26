@@ -1,20 +1,34 @@
-Tools can be used by right clicking while in the hand.
+Tools are used by **right-clicking** while held in hand.
 
-Mining Tools:
-[Pickaxe Axe](https://github.com/CarsonWebb/Terraria_Items/wiki/Pickaxe-Axe)
+---
 
-Movement Tools:
-[Magic Mirror](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Mirror)
-[Momentum Capacitor](https://github.com/CarsonWebb/Terraria_Items/wiki/Momentum-Capacitor)
-[Rod of Discord](https://github.com/CarsonWebb/Terraria_Items/wiki/Rod-of-Discord)
+##  Mining
 
-Summons:
-[Mechanical Egg](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Egg)
-[Mechanical Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Skull)
-https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Shrieker
+| Tool | Description |
+|------|-------------|
+| [Pickaxe Axe](https://github.com/CarsonWebb/Terraria_Items/wiki/Pickaxe-Axe) | Fast multi tool|
 
-Misc:
-[Cosmolight](https://github.com/CarsonWebb/Terraria_Items/wiki/Cosmolight)
-[Life Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Life-Crystal)
-[Mana Crystals](https://github.com/CarsonWebb/Terraria_Items/wiki/Mana-Crystal)
-[Torrential Tear](https://github.com/CarsonWebb/Terraria_Items/wiki/Torrential-Tear)
+##  Movement
+
+| Tool | Description |
+|------|-------------|
+| [Magic Mirror](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Mirror) |Returns user to their home |
+| [Momentum Capacitor](https://github.com/CarsonWebb/Terraria_Items/wiki/Momentum-Capacitor) | Accelerates user horizontaly|
+| [Rod of Discord](https://github.com/CarsonWebb/Terraria_Items/wiki/Rod-of-Discord) |Teleports user |
+
+##  Summons
+
+| Tool | Description |
+|------|-------------|
+| [Mechanical Egg](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Egg) |Summons Mechanical Dragon |
+| [Mechanical Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Skull) | Summons Mechanical Wither|
+| [Mechanical Shrieker](https://github.com/CarsonWebb/Terraria_Items/wiki/Mechanical-Shrieker) |Summons Mechanical Warden |
+
+## Misc
+
+| Tool | Description |
+|------|-------------|
+| [Cosmolight](https://github.com/CarsonWebb/Terraria_Items/wiki/Cosmolight) | Moves time forward|
+| [Life Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Life-Crystal) |Increases max life |
+| [Mana Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Mana-Crystal) |Increases max mana|
+| [Torrential Tear](https://github.com/CarsonWebb/Terraria_Items/wiki/Torrential-Tear) | Toggles rain|
