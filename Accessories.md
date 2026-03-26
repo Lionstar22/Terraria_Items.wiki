@@ -1,5 +1,3 @@
-# Accessories
-
 Accessories are equippable items that provide various stat boosts, including defense, damage, 
 and special abilities. To gain their effects, accessories must be placed in the **Accessories Inventory**, 
 which can be opened with `/ti accessory`.
