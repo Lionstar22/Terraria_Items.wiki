@@ -2,4 +2,4 @@ The Megashark is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/We
 
 Recipe:
 
-<img width="596" height="286" alt="2025-12-12_23 28 43" src="https://github.com/user-attachments/assets/260ed164-a482-4059-900b-dd7e0f31c5b1" />
+<img width="595" height="282" alt="2026-03-27_18 03 10" src="https://github.com/user-attachments/assets/a9f1d427-93b1-453d-82e2-4139dbaed35c" />
