@@ -14,6 +14,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 | [Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories) | Equippable items that provide buffs and bonuses |
 | [Ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo) | Projectiles for ranged weapons |
 | [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors) | Armor sets |
+| [Enemies](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies)| Different enemies|
 | [Hardmode](https://github.com/CarsonWebb/Terraria_Items/wiki/Hardmode)| Increases overall world difficulty |
 | [Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) | Crafting ingredients and resources |
 | [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) | Utility items |
