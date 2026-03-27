@@ -4,6 +4,6 @@ The Undead Miner is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki
 |-----------|-------------|
 | Bone Pickaxe | 10% |
 | Mining Helmet | 10% |
-| 1-4 TNT | 75%|
+| 1-3 TNT | 75%|
 
 <img width="305" height="554" alt="2026-03-27_18 39 06" src="https://github.com/user-attachments/assets/9859c885-f4e7-47db-91c6-e036dcc35274" />
