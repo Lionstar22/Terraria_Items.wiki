@@ -1,10 +1,10 @@
 ## Pre-Hardmode
 
-| Enemy | Spawn Rates|
-|-----------|-------------|
-| | |
+| Enemy | 
+|-----------|
+| [Undead Miner](https://github.com/CarsonWebb/Terraria_Items/wiki/Undead-Miner) |
 
 ## Hardmode
 
-| Enemy | Spawn Rates|
-|-----------|-------------|
+| Enemy |
+|-----------|
