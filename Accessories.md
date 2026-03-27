@@ -37,6 +37,7 @@ which can be opened with `/ti accessory`.
 | [Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem) | Grants bonus melee damage|
 | [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem) | Grants bonus ranged damage|
 | [Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem) |Grants bonus magic damage |
+| [Avenger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Avenger-Emblem) |Grants bonus damage |
 
 ## Misc
 
