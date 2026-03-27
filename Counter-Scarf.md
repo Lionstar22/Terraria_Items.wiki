@@ -1,4 +1,4 @@
-The Counter Scarf is an accessory that provides a 10% damage boost and gives the player a dodge that negates damage every 30 seconds.
+The Counter Scarf is an accessory that provides a 10% melee damage boost and gives the player a dodge that negates damage every 30 seconds.
 
 Recipe:
 
