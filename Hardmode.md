@@ -2,6 +2,6 @@
 
 ### Changes:
 - New weapons are sold at the Weaponsmith and Wandering Trader
-- [Soul of Night](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Night) and [Soul of Light](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Light) now drop in the Nether
+- [Soul of Night](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Night) and [Soul of Light](https://github.com/CarsonWebb/Terraria_Items/wiki/Soul-of-Light) are now drop in the Nether
 - Embelems can now be dropped
 - New enemies will spawn 
