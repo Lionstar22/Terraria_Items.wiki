@@ -2,4 +2,4 @@ The Neptunes Shell is an accessory that provides both water breathing and increa
 
 Shapeless Recipe:
 
-<img width="606" height="286" alt="2025-11-16_12 47 52" src="https://github.com/user-attachments/assets/fb2533d8-d4cd-41c2-a1db-1a13ebc261a4" />
+<img width="598" height="284" alt="2026-03-27_18 05 25" src="https://github.com/user-attachments/assets/bbedef27-675b-4bf5-9c5e-364c3d6ce830" />
