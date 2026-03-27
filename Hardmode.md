@@ -1,1 +1,1 @@
-##The world enters hardmode after the Ender Dragon has been defeated. If the Dragon has already been defeated then killing it again will put the world into hardmode.
+## The world enters hardmode after the Ender Dragon has been defeated. If the Dragon has already been defeated then killing it again will put the world into hardmode.
