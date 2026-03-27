@@ -1,4 +1,4 @@
-Fishing crates have a flat **5% chance** of being fished up, regardless of Luck of the Sea. 
+Fishing crates have a flat **7.5% chance** of being fished up, regardless of Luck of the Sea. 
 Certain crates can only be fished up in specific biomes. Crates can be right-clicked to open, 
 dropping their contents on the ground.
 
