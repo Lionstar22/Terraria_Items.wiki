@@ -1,9 +1,10 @@
-### Pre-Hardmode
+## Pre-Hardmode
 
-| Category | Description |
+| Enemy | Spawn Rates|
 |-----------|-------------|
+| | |
 
-### Hardmode
+## Hardmode
 
-| Category | Description |
+| Enemy | Spawn Rates|
 |-----------|-------------|
