@@ -10,6 +10,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 ## Contents
 
 | Category | Description |
+|-----------|-------------|
 | [Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories) | Equippable items that provide buffs and bonuses |
 | [Ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo) | Projectiles for ranged weapons |
 | [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors) | Armor sets |
