@@ -18,3 +18,4 @@
 | [Werewolf](https://github.com/CarsonWebb/Terraria_Items/wiki/Werewolf) |
 | [Icy Merman](https://github.com/CarsonWebb/Terraria_Items/wiki/Icy-Merman) |
 | [Ice Golem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Golem) |
+| [Sand Elemental](https://github.com/CarsonWebb/Terraria_Items/wiki/Sand-Elemental) |
