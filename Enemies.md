@@ -13,3 +13,4 @@
 
 | Enemy |
 |-----------|
+| [Possessed Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Possessed-Armor) |
