@@ -4,7 +4,8 @@
 |-----------|
 | [Undead Miner](https://github.com/CarsonWebb/Terraria_Items/wiki/Undead-Miner) |
 | [Tim](https://github.com/CarsonWebb/Terraria_Items/wiki/Tim) |
-| [Gnome](https://github.com/CarsonWebb/Terraria_Items/wiki/Gnome)
+| [Gnome](https://github.com/CarsonWebb/Terraria_Items/wiki/Gnome)|
+| [Raincoat Zombie](https://github.com/CarsonWebb/Terraria_Items/wiki/Raincoat-Zombie) |
 
 ## Hardmode
 
