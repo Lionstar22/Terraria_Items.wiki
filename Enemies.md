@@ -6,6 +6,7 @@
 | [Tim](https://github.com/CarsonWebb/Terraria_Items/wiki/Tim) |
 | [Gnome](https://github.com/CarsonWebb/Terraria_Items/wiki/Gnome)|
 | [Raincoat Zombie](https://github.com/CarsonWebb/Terraria_Items/wiki/Raincoat-Zombie) |
+| [Frozen Zombie](https://github.com/CarsonWebb/Terraria_Items/wiki/Frozen-Zombie)
 
 ## Hardmode
 
