@@ -1,6 +1,6 @@
 The Gnome is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) that is found on the surface. It has a 5% chance to replaces a regular zombie in the includes biomes:
 
-** Biomes: **
+**Biomes:**
 - Old Growth Birch Forests
 - Old Growth Pine Taigas
 - Old Growth Spruce Taigaa
