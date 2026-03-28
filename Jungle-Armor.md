@@ -1,4 +1,4 @@
-Jungle armor is a Pre-Hardmode set of [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
+Jungle armor is a Pre-Hardmode set of magic [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
 
 | Armor Piece| Bonus|
 |-----------|-------------|
