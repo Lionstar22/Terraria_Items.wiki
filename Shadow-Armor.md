@@ -1,4 +1,4 @@
-Shadow Armor is crafted using Demonite Bars has an armor rating equivilant to diamond. Its set bonus gives the player a 50% increase in walking speed.
+Shadow Armor is crafted using Demonite Bars has an armor rating equivilant to diamond. A full set will grant the player an additional 20% Critical strike chance and 20% movement speed increase.
 
 Recipes:
 
