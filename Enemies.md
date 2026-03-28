@@ -14,3 +14,4 @@
 | Enemy |
 |-----------|
 | [Possessed Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Possessed-Armor) |
+| [Skeleton Archer](https://github.com/CarsonWebb/Terraria_Items/wiki/Skeleton-Archer) |
