@@ -4,6 +4,7 @@
 |-----------|
 | [Undead Miner](https://github.com/CarsonWebb/Terraria_Items/wiki/Undead-Miner) |
 | [Tim](https://github.com/CarsonWebb/Terraria_Items/wiki/Tim) |
+| [Gnome](https://github.com/CarsonWebb/Terraria_Items/wiki/Gnome)
 
 ## Hardmode
 
