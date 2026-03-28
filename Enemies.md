@@ -17,3 +17,4 @@
 | [Skeleton Archer](https://github.com/CarsonWebb/Terraria_Items/wiki/Skeleton-Archer) |
 | [Werewolf](https://github.com/CarsonWebb/Terraria_Items/wiki/Werewolf) |
 | [Icy Merman](https://github.com/CarsonWebb/Terraria_Items/wiki/Icy-Merman) |
+| [Ice Golem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Golem) |
