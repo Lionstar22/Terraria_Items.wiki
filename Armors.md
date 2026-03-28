@@ -17,6 +17,7 @@ providing a **set bonus**. Armors cannot be enchanted and have no durability.
 
 | Armor | Class |
 |-------|-------------|
+| [Frost Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Armor) | Melee/Ranged |
 | [Hallowed Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Armor) |Any |
 
 ## Elytras
