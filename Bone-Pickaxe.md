@@ -1,0 +1,1 @@
+The Bone Pickaxe is a [tool](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) that has a 10% chance to be dropped by an [Undead Miner](https://github.com/CarsonWebb/Terraria_Items/wiki/Undead-Miner). It is equivilant to an Iron pickaxe
