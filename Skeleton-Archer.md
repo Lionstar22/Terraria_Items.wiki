@@ -5,3 +5,5 @@ Health: 40
 | Drops| Drop Rate|
 |-----------|-------------|
 | Magic Quiver | 2.5% |
+
+<img width="358" height="506" alt="2026-03-28_14 30 11" src="https://github.com/user-attachments/assets/bf0f0d24-ad0f-4af4-8731-1842d3df8dcb" />
