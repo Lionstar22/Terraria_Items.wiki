@@ -1,4 +1,4 @@
-The Frozen Zombie is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) that is found on the surface in snowy biomes.
+The Undead Miner is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) that is found underground. It has a 10% chance to replaces a regular skeleton anywhere below Y-Level 60.
 
 Health: 25
 
