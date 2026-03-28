@@ -26,5 +26,6 @@ Materials:
 | [Hellstone](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone) | 
 | [Fallen Star](https://github.com/CarsonWebb/Terraria_Items/wiki/Fallen-Star) | 
 | [Empty Bullet](https://github.com/CarsonWebb/Terraria_Items/wiki/Empty-Bullet) | 
+| [Illegal Gun Parts](https://github.com/CarsonWebb/Terraria_Items/wiki/Illegal-Gun-parts) |
 | [Frost Core](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Core) |
 | [Forbidden Fragment](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidded-Fragment) |
