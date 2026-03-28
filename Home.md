@@ -14,12 +14,13 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 | [Accessories](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories) | Equippable items that provide buffs and bonuses |
 | [Ammo](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo) | Projectiles for ranged weapons |
 | [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors) | Armor sets |
+| [Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks) | Placeable blocks |
+| [Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses) | Bosses and their drops |
 | [Enemies](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies)| Different enemies|
+| [Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates) | Loot crates obtained through fishing |
 | [Hardmode](https://github.com/CarsonWebb/Terraria_Items/wiki/Hardmode)| Increases overall world difficulty |
 | [Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) | Crafting ingredients and resources |
 | [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) | Utility items |
-| [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) | Melee, Ranged, and Magic weapons |
-| [Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks) | Placeable blocks |
-| [Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates) | Loot crates obtained through fishing |
 | [Vanity](https://github.com/CarsonWebb/Terraria_Items/wiki/Vanity) | Vanity System and vanity items|
-| [Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses) | Bosses and their drops |
+| [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) | Melee, Ranged, and Magic weapons |
+
