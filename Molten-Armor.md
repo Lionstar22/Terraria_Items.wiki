@@ -1,4 +1,11 @@
-Molten Armor is crafted using [Hellstone Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone-Bar). It has an armor rating equivalent to Netherite. Has a set Bonus of 25% increase in damage, Fire Resistance, and sets enemies hit on fire.
+Molten Armor is crafted using [Hellstone Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone-Bar). It has an armor rating equivalent to Netherite. Its set bonus grants immunity to fire damage.
+
+| Armor Piece| Bonus|
+|-----------|-------------|
+| Molten Helmet | +7% Critical Strike Chance |
+| Molten Chestplate | +10% Melee Damage |
+| Molten Leggings | +7% Melee Damage |
+| Molten Boots | +7% Melee Speed |
 
 Shapeless Recipes:
 
