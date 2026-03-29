@@ -9,6 +9,7 @@ providing a **set bonus**. Armors cannot be enchanted and have no durability.
 |-------|-------------|
 | [Cactus Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Cactus-Armor) | Any|
 | [Shadow Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Armor) | Any |
+| [Wizard Hat](https://github.com/CarsonWebb/Terraria_Items/wiki/Wizard-Hat) | Mage |
 | [Jungle Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Jungle-Armor) | Mage |
 | [Necro Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Necro-Armor) | Ranger |
 | [Molten Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Armor) | Melee |
