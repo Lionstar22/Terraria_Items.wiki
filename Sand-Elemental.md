@@ -9,6 +9,6 @@ Health: 200
 
 | Drops| Drop Rate|
 |-----------|-------------|
-| Forbidden Fragment | 100% |
+| [Forbidden Fragment](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidded-Fragment) | 100% |
 
 <img width="364" height="522" alt="2026-03-28_15 02 17" src="https://github.com/user-attachments/assets/947d46ce-82ba-4546-9ae3-98fa97ee5c40" />
