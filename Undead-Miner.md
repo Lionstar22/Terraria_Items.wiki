@@ -4,7 +4,7 @@ Health: 25
 
 | Drops| Drop Rate|
 |-----------|-------------|
-| Bone Pickaxe | 10% |
+| [Bone Pickaxe](https://github.com/CarsonWebb/Terraria_Items/wiki/Bone-Pickaxe) | 10% |
 | Mining Helmet | 10% |
 | 1-3 TNT | 75%|
 
