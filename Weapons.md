@@ -31,6 +31,7 @@
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | 
 | [Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow) | 
 | [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun) | 
+| [Sand Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Sand-Gun) |
 | [Boomstick](https://github.com/CarsonWebb/Terraria_Items/wiki/Boomstick) | 
 | [Phoenix Blaster](https://github.com/CarsonWebb/Terraria_Items/wiki/Phoenix-Blaster) | 
 | [Minishark](https://github.com/CarsonWebb/Terraria_Items/wiki/Minishark) | 
