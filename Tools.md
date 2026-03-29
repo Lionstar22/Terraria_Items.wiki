@@ -7,7 +7,7 @@ Tools are used by **right-clicking** while held in hand.
 | Tool | Description |
 |------|-------------|
 | [Pickaxe Axe](https://github.com/CarsonWebb/Terraria_Items/wiki/Pickaxe-Axe) | Fast multi tool|
-| [Bone Pickaxe](https://github.com/CarsonWebb/Terraria_Items/wiki/Bone-Pickaxe) | Bone |
+| [Bone Pickaxe](https://github.com/CarsonWebb/Terraria_Items/wiki/Bone-Pickaxe) | Bone Pickaxe |
 
 ##  Movement
 
