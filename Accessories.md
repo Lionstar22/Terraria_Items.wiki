@@ -34,6 +34,7 @@ which can be opened with `/ti accessory`.
 | [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield) |Provides knockback immunity |
 | [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf) | Grants bonus melee damage and a dodge|
 | [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle) | Provides damage reduction|
+| [Magic Quiver](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Quiver) | Grants bonus ranged damage |
 | [Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem) | Grants bonus melee damage|
 | [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem) | Grants bonus ranged damage|
 | [Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem) |Grants bonus magic damage |
