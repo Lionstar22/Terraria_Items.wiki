@@ -15,6 +15,6 @@ Health: 150
 
 | Drops| Drop Rate|
 |-----------|-------------|
-| Icy Core | 100% |
+| [Frost Core](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Core) | 100% |
 
 <img width="457" height="639" alt="2026-03-28_14 51 26" src="https://github.com/user-attachments/assets/0a835ce9-260e-4b84-9e55-aaf6dfc2b05f" />
