@@ -18,6 +18,7 @@
 | Weapon | 
 |--------|
 | [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur) | 
+| [Vampire Knives](https://github.com/CarsonWebb/Terraria_Items/wiki/Vampire-Knives) | 
 | [Christmas Tree Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Christmas-Tree-Sword) | 
 
 </details>
@@ -76,7 +77,7 @@
 ### Misc
 | Weapon |
 |--------|
-| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) | 
+| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) |  
 | [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | 
 
 </details>
