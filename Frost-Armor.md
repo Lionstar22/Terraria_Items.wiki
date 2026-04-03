@@ -1,11 +1,11 @@
 Frost Armor is a Hardmode set of melee/ranger [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
 
-| Armor Piece| Bonus|
-|-----------|-------------|
-| Frost Helmet | +16% Melee and Ranged Damage |
-| Frost Breastplate | +11% Critical Strike Chance |
-| Frost Leggings | +10% Melee and Ranged Damage |
-| Frost Boots | +10% Movement Speed, +10% Melee Speed |
+| Armor Piece| Bonus|Armor |
+|-----------|-------------|-------------|
+| Frost Helmet | +16% Melee and Ranged Damage |+5 Armor, Prot 3 |
+| Frost Breastplate | +11% Critical Strike Chance |+10 Armor, Prot 3 |
+| Frost Leggings | +10% Melee and Ranged Damage |+8 Armor, Prot 3 |
+| Frost Boots | +10% Movement Speed, +10% Melee Speed |+5 Armor, Prot 3 |
 
 Recipe:
 
