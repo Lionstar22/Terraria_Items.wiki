@@ -1,13 +1,13 @@
 The Hallowed Armor is an [armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors) made from [Hallowed Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Bar) that can be used for any class depending on the helmet. Its set bonus grants the player a dodge once every 30 seconds.
 
-| Armor Piece| Bonus|
-|-----------|-------------|
-| Hallowed Mask | +10% Melee Damage, +10% Melee Speed, +10% Critical Strike Chance |
-| Hallowed Helmet | +15% Ranger Damage, +8% Critical Strike Chance |
-| Hallowed Headgear | +12% Magic Damage, +100 Max Mana, +12% Critical Strike Chance |
-| Hallowed Chestplate | +7% Critical Strike Chance |
-| Hallowed Leggings | +5% Melee Damage |
-| Hallowed Boots | +5% Melee Damage, +20% Movement Speed |
+| Armor Piece| Bonus|Armor |
+|-----------|-------------|-------------|
+| Hallowed Mask | +10% Melee Damage, +10% Melee Speed, +10% Critical Strike Chance |+20 Armor, Prot 5 |
+| Hallowed Helmet | +15% Ranger Damage, +8% Critical Strike Chance |+20 Armor, Prot 2 |
+| Hallowed Headgear | +12% Magic Damage, +100 Max Mana, +12% Critical Strike Chance |+20 Armor |
+| Hallowed Chestplate | +7% Critical Strike Chance |+25 Armor, Prot 5 |
+| Hallowed Leggings | +5% Melee Damage |+20 Armor, Prot 5 |
+| Hallowed Boots | +5% Melee Damage, +20% Movement Speed |+15 Armor, Prot 5 |
 
 Recipes:
 
