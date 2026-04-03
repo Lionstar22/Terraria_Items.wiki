@@ -1,0 +1,7 @@
+The Tainted Blade is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out a beam that deals 75% damage, while also applying slowness and poison.
+
+Damage: 18
+
+Recipe:
+
+<img width="592" height="281" alt="2026-04-02_21 40 38" src="https://github.com/user-attachments/assets/d90d5af3-e907-42db-a30f-74331840f50a" />
