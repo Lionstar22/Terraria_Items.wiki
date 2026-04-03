@@ -1,4 +1,4 @@
-The Tainted Blade is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out a beam that deals 75% damage, while also applying slowness and poison.
+The Caustic Edge is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that is an upgrade to the [Tainted Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Tainted-Blade). It shoots out a beam that deals 75% damage, while also applying slowness and poison.
 
 Damage: 18
 
