@@ -1,4 +1,11 @@
-Shadow Armor is crafted using Demonite Bars has an armor rating equivilant to diamond. A full set will grant the player an additional 20% Critical strike chance and 20% movement speed increase.
+Shadow Armor is crafted using Demonite Bars has an armor rating equivilant to diamond. 
+
+| Armor Piece | Bonus | Armor |
+|-----------|-------------|-------------|
+| Shadow Helmet | +5% Critical Strike Chance, +5% Movement Speed | +3 Armor |
+| Shadow Scalemail | +5% Critical Strike Chance, +5% Movement Speed | +8 Armor |
+| Shadow Leggings | +5% Critical Strike Chance, +5% Movement Speed | +6 Armor |
+| Shadow Greaves | +5% Critical Strike Chance, +5% Movement Speed | +3 Armor |
 
 Recipes:
 
