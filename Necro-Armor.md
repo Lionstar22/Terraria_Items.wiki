@@ -1,11 +1,11 @@
 Necro Armor is a Pre-Hardmode set of ranger [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
 
-| Armor Piece| Bonus|
-|-----------|-------------|
-| Necro Helmet | +5% Ranged Damage |
-| Necro Breastplate | +5% Ranged Damage, +5% Critical Strike Chance |
-| Necro Leggings | +5% Ranged Damage, +5% Critical Strike Chance |
-| Necro Greaves | +5% Ranged Damage |
+| Armor Piece| Bonus|Armor |
+|-----------|-------------|-------------|
+| Necro Helmet | +5% Ranged Damage |+3 Armor |
+| Necro Breastplate | +5% Ranged Damage, +5% Critical Strike Chance |+8 Armor |
+| Necro Leggings | +5% Ranged Damage, +5% Critical Strike Chance |+6 Armor |
+| Necro Greaves | +5% Ranged Damage |+3 Armor |
 
 Recipes:
 
