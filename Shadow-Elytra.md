@@ -1,3 +1,5 @@
+DEPRECIATED: No longer craftable in recent versions
+
 Elytra combinded with [Demonite Bars](https://github.com/CarsonWebb/Terraria_Items/wiki/Demonite-Bar).
 
 Recipe:
