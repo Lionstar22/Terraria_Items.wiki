@@ -18,6 +18,7 @@
 ### Hardmode Melee
 | Weapon | 
 |--------|
+| [Breaker Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Breaker-Blade) |
 | [Ice Sickle](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Sickle) |
 | [Caustic Edge](https://github.com/CarsonWebb/Terraria_Items/wiki/Caustic-Edge) |
 | [Vampire Knives](https://github.com/CarsonWebb/Terraria_Items/wiki/Vampire-Knives) | 
