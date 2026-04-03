@@ -1,11 +1,11 @@
 Jungle armor is a Pre-Hardmode set of magic [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
 
-| Armor Piece| Bonus|
-|-----------|-------------|
-| Jungle Hat | +40 Max Mana, +6% Critical Strike Chance |
-| Jungle Shirt | +20 Max Mana, +6% Magic Damage |
-| Jungle Leggings | +20 Max Mana, +6% Magic Damage |
-| Jungle Pants | +20 Max Mana, +6% Critical Strike Chance |
+| Armor Piece| Bonus|Armor |
+|-----------|-------------|-------------|
+| Jungle Hat | +40 Max Mana, +6% Critical Strike Chance | +2 Armor |
+| Jungle Shirt | +20 Max Mana, +6% Magic Damage |+6 Armor |
+| Jungle Leggings | +20 Max Mana, +6% Magic Damage |+5 Armor |
+| Jungle Pants | +20 Max Mana, +6% Critical Strike Chance |+2 Armor |
 
 Recipes:
 
