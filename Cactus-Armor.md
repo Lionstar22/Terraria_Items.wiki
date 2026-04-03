@@ -3,8 +3,9 @@ Cactus Armor is made from cactus' and has the Set Bonus: Attackers Take Damage F
 | Armor Piece | Armor |
 |-----------|-------------|
 | Cactus Helmet | +1 Armor |
-| Cactus Helmet | +1 Armor |
-| Cactus Helmet | +1 Armor |
+| Cactus Chestplate | +2 Armor |
+| Cactus Leggings | +2 Armor |
+| Cactus Boots | +1 Armor |
 
 Recipe:
 
