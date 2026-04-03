@@ -1,3 +1,5 @@
+DEPRECIATED: No longer craftable in recent versions
+
 Elytra combined with a [Hellstone Bar](https://github.com/CarsonWebb/Terraria_Items/wiki/Hellstone-Bar).
 
 Shapeless Recipe:
