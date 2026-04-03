@@ -2,7 +2,7 @@ The Frost Elytra is a Hardmode set of melee/ranger [Armor](https://github.com/Ca
 
 | Armor Piece| Bonus|Armor |
 |-----------|-------------|-------------|
-| Frost eLYTRA | +5% Critical Strike Chance |+5 Armor|
+| Frost Elytra | +5% Critical Strike Chance |+5 Armor|
 
 Recipe:
 
