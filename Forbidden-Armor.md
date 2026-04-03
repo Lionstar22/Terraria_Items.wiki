@@ -1,11 +1,11 @@
 Forbidden Armor is a Hardmode set of mage [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
 
-| Armor Piece| Bonus|
-|-----------|-------------|
-| Forbidden Mask | +15% Magic Damage |
-| Forbidden Robes | +40 Max Mana |
-| Forbidden Leggings | +10% Magic Damage |
-| Forbidden Treads| +40 Max Mana, +10% Magic Damage  |
+| Armor Piece| Bonus|Armor |
+|-----------|-------------|-------------|
+| Forbidden Mask | +15% Magic Damage |+3 Armor, Prot 2 |
+| Forbidden Robes | +40 Max Mana |+8 Armor, Prot 2 |
+| Forbidden Leggings | +10% Magic Damage |+6 Armor, Prot 2 |
+| Forbidden Treads| +40 Max Mana, +10% Magic Damage  |+3 Armor, Prot 2 |
 
 Recipes:
 
