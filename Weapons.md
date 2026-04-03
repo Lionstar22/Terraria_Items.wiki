@@ -11,15 +11,16 @@
 | [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) | 
 | [Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury) | |
 | [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass) | 
-| [Tainted Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Tainted-Blade)
+| [Tainted Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Tainted-Blade) |
 | [Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade) | 
 
 
 ### Hardmode Melee
 | Weapon | 
 |--------|
-| [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur) | 
+| [Caustic Edge](https://github.com/CarsonWebb/Terraria_Items/wiki/Caustic-Edge) |
 | [Vampire Knives](https://github.com/CarsonWebb/Terraria_Items/wiki/Vampire-Knives) | 
+| [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur) | 
 | [Christmas Tree Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Christmas-Tree-Sword) | 
 
 </details>
