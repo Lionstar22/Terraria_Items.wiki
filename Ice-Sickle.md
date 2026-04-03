@@ -1,4 +1,4 @@
-The Ice Sickle is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out icy sickles. It has a 1% chance to de dropped from monsters in snowy biomes, either on the surface or underground.
+The Ice Sickle is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out icy sickles that can pirce 5 times. It has a 1% chance to de dropped from monsters in snowy biomes, either on the surface or underground.
 
 **Biomes:**
 - Snowy Taiga
