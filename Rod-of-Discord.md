@@ -1,5 +1,3 @@
-CURRENTLY BROKEN! On use the Rod of Discord teleports the player to whichever block they are looking at within 150 blocks. If used too frequently then it applies damage.
+The Rod of Discord is a Hardmode [tool](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools). It can be obtained by trading with a Cleric in Hardmode. On use the Rod of Discord teleports the player to whichever block they are looking at within 150 blocks. If used too frequently then it applies damage.
 
-Recipe:
-
-<img width="604" height="286" alt="2025-11-16_21 46 35" src="https://github.com/user-attachments/assets/df25be74-5ec1-45c4-83d6-23e77e72ba09" />
+<img width="548" height="281" alt="2026-04-06_18 50 08" src="https://github.com/user-attachments/assets/d57d8825-d377-43b2-aee7-ba485132ff70" />
