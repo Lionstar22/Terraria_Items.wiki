@@ -70,6 +70,7 @@
 ### Hardmode Magic
 | Weapon | 
 |--------|
+| [Laser Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Laser-Rifle) |
 | [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff) | 
 | [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun) | 
 | [Magic Harp](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Harp) | 
