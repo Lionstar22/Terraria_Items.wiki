@@ -6,4 +6,4 @@ Wooden Crates can be fished up from any biome/body of water and contain the foll
 | Raw Copper and Raw Iron   | 4-15       | 14%   |
 | Copper Ingot and Iron Ingot  | 2-5       | 11%   |
 | Potion of (Fire Res, Swiftness, Night Vision, or Watter Breathing)  | 1       | 14%   |
-| Potion of Healing or [Lesser Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Lesser-Mana-Potion)  | 1 or 5-15 | 33%   |
+| Potion of Healing / [Lesser Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Lesser-Mana-Potion)  | 1 / 5-15 | 33%   |
