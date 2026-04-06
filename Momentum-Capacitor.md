@@ -1,5 +1,3 @@
-When using the Momentum Capactior it accelerates your horizontal speed.
+The Momentum Capacitor is a [tool](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) that increases the players horizontal velocity. It can be obtained by trading with a Toolsmith in Hardmode after defeating all 3 Mechanical [Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses).
 
-Recipe:
-
-<img width="601" height="283" alt="2025-11-16_21 38 02" src="https://github.com/user-attachments/assets/daf652db-3f99-437c-97aa-fff22e807997" />
+<img width="547" height="280" alt="2026-04-06_18 54 55" src="https://github.com/user-attachments/assets/5e750fdd-8d71-4644-93cd-13c0d147e4d4" />
