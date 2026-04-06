@@ -2,6 +2,15 @@ Tools are used by **right-clicking** while held in hand.
 
 ---
 
+##  Potions
+
+| Potion | Description |
+|------|-------------|
+| [Lesser Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Lesser-Mana-Potion) | +50 Mana |
+| [Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Mana-Potion) | +100 Mana |
+| [Greater Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Greater-Mana-Potion) | +200 Mana |
+| [Super Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Super-Mana-Potion) | +300 Mana |
+
 ##  Mining
 
 | Tool | Description |
