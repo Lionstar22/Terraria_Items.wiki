@@ -46,7 +46,8 @@
 ### Hardmode Ranger
 | Weapon |
 |--------|
-|[Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow) | 
+| [Clockwork Assault Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Clockwork-Assault-Rifle) |
+| [Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow) | 
 | [Pulse Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Pulse-Bow) | 
 | [Hallowed Repeater](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Repeater) | 
 | [Megashark](https://github.com/CarsonWebb/Terraria_Items/wiki/Megashark) | 
