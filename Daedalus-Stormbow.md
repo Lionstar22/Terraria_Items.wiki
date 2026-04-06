@@ -1,5 +1,5 @@
-The Daedalus Stormbow is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that rains arrows from above the block you are looking at, doing so consumes arrows.
+The Daedalus Stormbow is a Hardmode [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that rains arrows from above the block you are looking at, doing so consumes arrows.
 
 Recipe:
 
-<img width="595" height="283" alt="2026-01-21_19 54 05" src="https://github.com/user-attachments/assets/b9249a35-840c-416a-8260-51ecfaf7f96f" />
+<img width="599" height="287" alt="2026-04-06_19 00 49" src="https://github.com/user-attachments/assets/bd035145-3728-4ccb-967c-6c3506a51942" />
