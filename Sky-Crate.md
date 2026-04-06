@@ -6,4 +6,4 @@ Sky Crates can be fished up when the player is above 175 blocks regardless of bi
 | Raw Gold and Raw Iron   | 12-21       | 16%   |
 | Gold Ingot and Iron Ingot  | 4-7       | 20%   |
 | Potion of (Fire Res, Strength, Night Vision, or Regeneration)  | 1       | 25%   |
-| Potion of Healing  | 1       | 50%   |
+| Potion of Healing / [Lesser Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Lesser-Mana-Potion)  | 1 / 5-17 | 50% |
