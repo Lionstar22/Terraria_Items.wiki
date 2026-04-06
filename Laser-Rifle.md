@@ -1,4 +1,4 @@
-The Laser Rifle is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out laser beams that can pierce up to 3 times. It has a 33% chance to be dropped from the Ender Dragon.
+The Laser Rifle is a Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out laser beams that can pierce up to 3 times. It has a 33% chance to be dropped from the Ender Dragon.
 
 Damage: 8
 
