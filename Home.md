@@ -1,7 +1,7 @@
 # 🌳Terraria Items Wiki⛏️
 
 Welcome! This wiki covers everything you need to know about the **Terraria Items** plugin — 
-a passion project that brings items from Terraria and the Terraria Calamity Mod into Minecraft.
+a passion project that brings items from Terraria and the Terraria Calamity Mod into Minecraft!
 
 > ⚠️ **Note:** Not all items are balanced — this plugin is focused on fun!
 
