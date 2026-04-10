@@ -51,6 +51,7 @@ which can be opened with `/ti accessory`.
 | [Ankh Shield](https://github.com/Lionstar22/Terraria_Items/wiki/Ankh-Shield) | Grants immunity to most debuffs, knockback, fire| ❌|
 | [Titan Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Titan-Glove) | Increased Knockback| ❌|
 | [Power Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Power-Glove) | Increased Knockback and Attack Speed |❌|
+| [Mechanical Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Mechanical-Glove)|Increased Knockback, Attack Speed, Melee Damage|❌|
 
 ## Misc
 
