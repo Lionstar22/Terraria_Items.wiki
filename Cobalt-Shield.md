@@ -1,4 +1,4 @@
-The Cobalt Shield is an accessory that provides knockback immunity from most sources, and grants 4% damage reduction.
+The Cobalt Shield is an accessory that provides knockback immunity from most sources, and grants +1 Armor.
 
 Recipe:
 
