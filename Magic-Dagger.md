@@ -1,4 +1,4 @@
-The Magic Dagger is a Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that throws out magic daggers. I has a chance to be dropped by Shulkers.
+The Magic Dagger is a Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that throws out magic daggers. I has a chance to be dropped by [Shulkers](https://github.com/Lionstar22/Terraria_Items/wiki/Shulker-Mimic).
 
 Mana Cost: 6
 Damage: 9
