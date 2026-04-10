@@ -57,6 +57,7 @@ which can be opened with `/ti accessory`.
 | [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
 | [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
+| [Obsidian Horseshoe](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Horseshoe)| Prevents fire and fall damage|✅ |
 | [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull) |Prevents fire damage |✅ |
 | [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar) | Grants poison immunity|❌|
 | [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold) |Grants darkness and blindess immunity |❌|
