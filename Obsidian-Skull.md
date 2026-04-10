@@ -1,4 +1,4 @@
-The Obsidian Skull is an accessory that prvents damage from fire sources and grants 4% damage resistance.
+The Obsidian Skull is an accessory that prvents damage from fire sources and grants +1 Armor.
 
 Recipe:
 
