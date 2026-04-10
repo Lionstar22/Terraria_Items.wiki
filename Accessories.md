@@ -12,45 +12,45 @@ which can be opened with `/ti accessory`.
 | Accessory | Description | Obtainable Pre-Hardmode |
 |-----------|-------------|:-----------:|
 | [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) | Provides speed boost| ✅ |
-| [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon) |Provides jump boost |
-| [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |
-| [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|
-| [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind) | Provides speed boost|
-| [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |
-| [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |
-| [Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle) | Allows for double jump|
-| [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle) |Allows for double jump |
+| [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon) |Provides jump boost |✅ |
+| [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |✅ |
+| [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|❌|
+| [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind) | Provides speed boost|✅ |
+| [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |✅ |
+| [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |✅ |
+| [Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle) | Allows for double jump|✅ |
+| [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle) |Allows for double jump |✅ |
 
-## Health
+## Health and Mana
 
-| Accessory | Description |
-|-----------|-------------|
-| [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration) |Grants health regeneration |
+| Accessory | Description |Obtainable Pre-Hardmode |
+|-----------|-------------|:-----------:|
+| [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration) |Grants health regeneration |✅ |
 
 ## Combat
 
-| Accessory | Description |
-|-----------|-------------|
-| [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield) |Provides knockback immunity |
-| [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf) | Grants bonus melee damage and a dodge|
-| [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle) | Provides damage reduction|
-| [Feral Claws](https://github.com/CarsonWebb/Terraria_Items/wiki/Feral-Claws) | Increases Attack Speed |
-| [Magic Quiver](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Quiver) | Grants bonus ranged damage |
-| [Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem) | Grants bonus melee damage|
-| [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem) | Grants bonus ranged damage|
-| [Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem) |Grants bonus magic damage |
-| [Avenger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Avenger-Emblem) |Grants bonus damage |
+| Accessory | Description |Obtainable Pre-Hardmode |
+|-----------|-------------|:-----------:|
+| [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield) |Provides knockback immunity |✅ |
+| [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf) | Grants bonus melee damage and a dodge|✅ |
+| [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle) | Provides damage reduction|✅ |
+| [Feral Claws](https://github.com/CarsonWebb/Terraria_Items/wiki/Feral-Claws) | Increases Attack Speed |✅ |
+| [Magic Quiver](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Quiver) | Grants bonus ranged damage |❌|
+| [Warrior Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Warrior-Emblem) | Grants bonus melee damage|❌|
+| [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem) | Grants bonus ranged damage|❌|
+| [Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem) |Grants bonus magic damage |❌|
+| [Avenger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Avenger-Emblem) |Grants bonus damage |❌|
 
 ## Misc
 
-| Accessory | Description |
-|-----------|-------------|
-| [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |
-| [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |
-| [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|
-| [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull) |Prevents fire damage |
-| [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar) | Grants poison immunity|
-| [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold) |Grants darkness and blindess immunity |
-| [Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock) |Grants slowness immunity |
-| [Vitamins](https://github.com/CarsonWebb/Terraria_Items/wiki/Vitamins) | Grants weakness immunity|
-| [Night Vision Goggles](https://github.com/CarsonWebb/Terraria_Items/wiki/Night-Vision-Goggles) |Grants night vision |
+| Accessory | Description |Obtainable Pre-Hardmode |
+|-----------|-------------|:-----------:|
+| [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
+| [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
+| [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
+| [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull) |Prevents fire damage |✅ |
+| [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar) | Grants poison immunity|❌|
+| [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold) |Grants darkness and blindess immunity |❌|
+| [Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock) |Grants slowness immunity |❌|
+| [Vitamins](https://github.com/CarsonWebb/Terraria_Items/wiki/Vitamins) | Grants weakness immunity|❌|
+| [Night Vision Goggles](https://github.com/CarsonWebb/Terraria_Items/wiki/Night-Vision-Goggles) |Grants night vision |✅ |
