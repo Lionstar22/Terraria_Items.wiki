@@ -52,6 +52,10 @@ which can be opened with `/ti accessory`.
 | [Titan Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Titan-Glove) | Increased Knockback| ❌|
 | [Power Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Power-Glove) | Increased Knockback and Attack Speed |❌|
 | [Mechanical Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Mechanical-Glove)|Increased Knockback, Attack Speed, Melee Damage|❌|
+| [Star Cloak](https://github.com/Lionstar22/Terraria_Items/wiki/Star-Cloak) | Rains down stars when damaged|❌|
+| [Cross Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Cross-Necklace)| Increases immunity frames|❌|
+| [Bee Cloak](https://github.com/Lionstar22/Terraria_Items/wiki/Bee-Cloak)| Rains down stars, regeneration when damaged|❌|
+| [Star Veil](https://github.com/Lionstar22/Terraria_Items/wiki/Star-Veil) | Rains down stars, Increases immunity frames |❌|
 
 ## Misc
 
