@@ -46,6 +46,9 @@ which can be opened with `/ti accessory`.
 | [Ranger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Ranger-Emblem) | Grants bonus ranged damage|❌|
 | [Sorcerer Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Sorcerer-Emblem) |Grants bonus magic damage |❌|
 | [Avenger Emblem](https://github.com/CarsonWebb/Terraria_Items/wiki/Avenger-Emblem) |Grants bonus damage |❌|
+| [Obsidian Shield](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Shield) |Provides knockback and fire immunity|✅ |
+| [Ankh Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Ankh-Charm) | Grants immunity to most debuffs| ❌|
+| [Ankh Shield](https://github.com/Lionstar22/Terraria_Items/wiki/Ankh-Shield) | Grants immunity to most debuffs, knockback, fire| ❌|
 
 ## Misc
 
