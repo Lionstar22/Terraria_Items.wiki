@@ -49,6 +49,8 @@ which can be opened with `/ti accessory`.
 | [Obsidian Shield](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Shield) |Provides knockback and fire immunity|✅ |
 | [Ankh Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Ankh-Charm) | Grants immunity to most debuffs| ❌|
 | [Ankh Shield](https://github.com/Lionstar22/Terraria_Items/wiki/Ankh-Shield) | Grants immunity to most debuffs, knockback, fire| ❌|
+| [Titan Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Titan-Glove) | Increased Knockback| ❌|
+| [Power Glove](https://github.com/Lionstar22/Terraria_Items/wiki/Power-Glove) | Increased Knockback and Attack Speed |❌|
 
 ## Misc
 
