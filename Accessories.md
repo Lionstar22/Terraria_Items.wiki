@@ -20,6 +20,7 @@ which can be opened with `/ti accessory`.
 | [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |✅ |
 | [Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle) | Allows for double jump|✅ |
 | [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle) |Allows for double jump |✅ |
+| [Panic Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Panic-Necklace) |Increases Speed when damaged |✅ |
 
 ## Health and Mana
 
