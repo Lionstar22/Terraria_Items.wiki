@@ -11,7 +11,7 @@ which can be opened with `/ti accessory`.
 
 | Accessory | Description | Obtainable Pre-Hardmode |
 |-----------|-------------|-------------|
-| [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) | Provides speed boost|     ✅ |
+| [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) | Provides speed boost| :✅: |
 | [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon) |Provides jump boost |
 | [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |
 | [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|
