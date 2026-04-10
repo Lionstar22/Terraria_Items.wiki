@@ -1,6 +1,7 @@
 The Crystal Storm is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots out crystals that bounce infinitely.
 
 Mana Cost: 5
+
 Damage: 6
 
 Recipe:
