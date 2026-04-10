@@ -27,6 +27,7 @@ which can be opened with `/ti accessory`.
 | Accessory | Description |Obtainable Pre-Hardmode |
 |-----------|-------------|:-----------:|
 | [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration) |Grants health regeneration |✅ |
+| [Band of Starpower](https://github.com/Lionstar22/Terraria_Items/wiki/Band-of-Starpower)| Increases maximum Mana|✅ |
 
 ## Combat
 
