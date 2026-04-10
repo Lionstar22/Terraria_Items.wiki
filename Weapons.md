@@ -76,6 +76,7 @@
 | [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun) | 
 | [Magic Harp](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Harp) | 
 | [Crystal Storm](https://github.com/CarsonWebb/Terraria_Items/wiki/Crystal-Storm) | 
+| [Magic Daggers](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Dagger) |
 </details>
 
 <details>
