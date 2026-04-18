@@ -9,6 +9,7 @@
 | [Frozen Zombie](https://github.com/CarsonWebb/Terraria_Items/wiki/Frozen-Zombie) |
 | [Doctor Bones](https://github.com/CarsonWebb/Terraria_Items/wiki/Doctor-Bones) |
 | [Blood Zombie](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Zombie) |
+| [The Bride](https://github.com/Lionstar22/Terraria_Items/wiki/The-Bride) |
 
 ## Hardmode
 
