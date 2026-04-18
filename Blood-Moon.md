@@ -1,0 +1,1 @@
+The Blood Moon is an [event](https://github.com/Lionstar22/Terraria_Items/wiki/Events)
