@@ -1,0 +1,1 @@
+The Blood Zombie is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) that can replace Zombies during a [Blood Moon](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Moon).
