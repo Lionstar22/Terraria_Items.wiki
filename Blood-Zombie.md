@@ -2,4 +2,8 @@ The Blood Zombie is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki
 
 Health: 30
 
+| Drops| Drop Rate|
+|-----------|-------------|
+| [Shark Tooth](https://github.com/CarsonWebb/Terraria_Items/wiki/Bone-Pickaxe) | 5% |
+
 <img width="269" height="450" alt="2026-04-17_20 31 25" src="https://github.com/user-attachments/assets/ea0335a0-8ce9-40d9-9fa4-137b33942a48" />
