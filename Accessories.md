@@ -57,6 +57,7 @@ which can be opened with `/ti accessory`.
 | [Cross Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Cross-Necklace)| Increases immunity frames|❌|
 | [Bee Cloak](https://github.com/Lionstar22/Terraria_Items/wiki/Bee-Cloak)| Rains down stars, regeneration when damaged|❌|
 | [Star Veil](https://github.com/Lionstar22/Terraria_Items/wiki/Star-Veil) | Rains down stars, Increases immunity frames |❌|
+| [Stinger Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Stinger-Necklace) | Increases Attack Damage, regeneration when damaged| ✅|
 
 ## Misc
 
