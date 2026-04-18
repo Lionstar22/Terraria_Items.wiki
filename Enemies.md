@@ -8,6 +8,7 @@
 | [Raincoat Zombie](https://github.com/CarsonWebb/Terraria_Items/wiki/Raincoat-Zombie) |
 | [Frozen Zombie](https://github.com/CarsonWebb/Terraria_Items/wiki/Frozen-Zombie) |
 | [Doctor Bones](https://github.com/CarsonWebb/Terraria_Items/wiki/Doctor-Bones) |
+| [Blood Zombie](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Zombie) |
 
 ## Hardmode
 
