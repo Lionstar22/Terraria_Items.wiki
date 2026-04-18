@@ -34,6 +34,7 @@
 ### Pre-Hardmode Ranger
 | Weapon | 
 |--------|
+| [Blood Rain Bow](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Rain-Bow) |
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | 
 | [Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow) | 
 | [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun) | 
