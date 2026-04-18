@@ -11,6 +11,7 @@
 | [Blood Zombie](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Zombie) |
 | [The Bride](https://github.com/Lionstar22/Terraria_Items/wiki/The-Bride) |
 | [The Groom](https://github.com/Lionstar22/Terraria_Items/wiki/The-Groom) |
+| [Zombie Merman](https://github.com/Lionstar22/Terraria_Items/wiki/Zombie-Merman) |
 
 ## Hardmode
 
