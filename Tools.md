@@ -42,3 +42,4 @@ Tools are used by **right-clicking** while held in hand.
 | [Life Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Life-Crystal) |Increases max life |
 | [Mana Crystal](https://github.com/CarsonWebb/Terraria_Items/wiki/Mana-Crystal) |Increases max mana|
 | [Torrential Tear](https://github.com/CarsonWebb/Terraria_Items/wiki/Torrential-Tear) | Toggles rain|
+| [Bloody Tear](https://github.com/Lionstar22/Terraria_Items/wiki/Bloody-Tear) | Summons [Blood Moon](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Moon/_edit) |
