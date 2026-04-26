@@ -10,6 +10,7 @@ Tools are used by **right-clicking** while held in hand.
 | [Chum Caster](https://github.com/Lionstar22/Terraria_Items/wiki/Chum-Caster) |
 | [Scarab Fishing Rod](https://github.com/Lionstar22/Terraria_Items/wiki/Scarab-Fishing-Rod) |
 | [Fiberglass Fishing Pole](https://github.com/Lionstar22/Terraria_Items/wiki/Fiberglass-Fishing-Pole) |
+| [Mechanic's Rod](https://github.com/Lionstar22/Terraria_Items/wiki/Mechanic's-Rod) |
 
 ##  Potions
 
