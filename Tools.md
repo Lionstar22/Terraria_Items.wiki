@@ -12,6 +12,7 @@ Tools are used by **right-clicking** while held in hand.
 | [Fiberglass Fishing Pole](https://github.com/Lionstar22/Terraria_Items/wiki/Fiberglass-Fishing-Pole) |
 | [Mechanic's Rod](https://github.com/Lionstar22/Terraria_Items/wiki/Mechanic's-Rod) |
 | [Sitting Duck's Fishing Pole](https://github.com/Lionstar22/Terraria_Items/wiki/Sitting-Duck's-Fishing-Pole) |
+| [Golden Fishing Rod](https://github.com/Lionstar22/Terraria_Items/wiki/Golden-Fishing-Rod) |
 
 ##  Potions
 
