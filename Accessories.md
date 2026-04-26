@@ -29,8 +29,10 @@ which can be opened with `/ti accessory`.
 |-----------|-------------|:-----------:|
 | [Band of Regeneration](https://github.com/CarsonWebb/Terraria_Items/wiki/Band-of-Regeneration) |Grants health regeneration |✅ |
 | [Band of Starpower](https://github.com/Lionstar22/Terraria_Items/wiki/Band-of-Starpower)| Increases maximum Mana|✅ |
+| [Mana Flower](https://github.com/Lionstar22/Terraria_Items/wiki/Mana-Flower) | Decreases Mana Usage, uses Mana Potions| ✅ |
 | [Mana Regeneration Band](https://github.com/Lionstar22/Terraria_Items/wiki/Mana-Regeneration-Band)| Increases Max Mana and regeneration| ✅ |
 | [Magic Cuffs](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Cuffs)| Increases max mana, +mana on damage| ✅ |
+| [Nature's Gift](https://github.com/Lionstar22/Terraria_Items/wiki/Nature's-Gift)| Decreases Mana Usage| ✅ |
 | [Honey Comb](https://github.com/Lionstar22/Terraria_Items/wiki/Honey-Comb)| Grants Regen when damaged| ✅ |
 
 ## Combat
