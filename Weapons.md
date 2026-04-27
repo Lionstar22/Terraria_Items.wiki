@@ -34,6 +34,7 @@
 ### Pre-Hardmode Ranger
 | Weapon | 
 |--------|
+| [Throwing Knife](https://github.com/Lionstar22/Terraria_Items/wiki/Throwing-Knife) |
 | [Blood Rain Bow](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Rain-Bow) |
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | 
 | [Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow) | 
