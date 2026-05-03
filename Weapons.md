@@ -97,5 +97,10 @@
 | [Bomb](https://github.com/Lionstar22/Terraria_Items/wiki/Bomb) |
 | [Dynamite](https://github.com/Lionstar22/Terraria_Items/wiki/Dynamite) |
 | [Sticky Grenade](https://github.com/Lionstar22/Terraria_Items/wiki/Sticky-Grenade) |
+| [Sticky Bomb](https://github.com/Lionstar22/Terraria_Items/wiki/Stciky-Bomb) |
+| [Sticky Dynamite](https://github.com/Lionstar22/Terraria_Items/wiki/Sticky-Dynamite) |
+| [Bouncy Grenade](https://github.com/Lionstar22/Terraria_Items/wiki/Bouncy-Grenade) |
+| [Bouncy Bomb](https://github.com/Lionstar22/Terraria_Items/wiki/Bouncy-Bomb) |
+| [Bouncy dynamite](https://github.com/Lionstar22/Terraria_Items/wiki/Bouncy-Dynamite) |
 
 </details>
