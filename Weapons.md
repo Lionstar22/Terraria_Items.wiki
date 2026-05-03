@@ -35,6 +35,9 @@
 | Weapon | 
 |--------|
 | [Throwing Knife](https://github.com/Lionstar22/Terraria_Items/wiki/Throwing-Knife) |
+| [Shuriken](https://github.com/Lionstar22/Terraria_Items/wiki/Shuriken) |
+| [Poisoned Knife](https://github.com/Lionstar22/Terraria_Items/wiki/Poisoned-Knife) |
+| [Bone Throwing Knife](https://github.com/Lionstar22/Terraria_Items/wiki/Bone-Throwing-Knife) |
 | [Blood Rain Bow](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Rain-Bow) |
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | 
 | [Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow) | 
