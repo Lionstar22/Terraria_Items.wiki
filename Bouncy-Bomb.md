@@ -1,4 +1,4 @@
-The Bouncy  Bomb is a Pre-Hardmode consumable [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that throws out a bombthat will bounce off of blocks. It will eplxode after 3 seconds. Its explosion is small and will destroy blocks.
+The Bouncy Bomb is a Pre-Hardmode consumable [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that throws out a bomb that will bounce off of blocks. It will eplxode after 3 seconds. Its explosion is small and will destroy blocks.
 
 Recipe:
 
