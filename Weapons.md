@@ -96,5 +96,6 @@
 | [Grenade](https://github.com/Lionstar22/Terraria_Items/wiki/Grenade) |
 | [Bomb](https://github.com/Lionstar22/Terraria_Items/wiki/Bomb) |
 | [Dynamite](https://github.com/Lionstar22/Terraria_Items/wiki/Dynamite) |
+| [Sticky Grenade](https://github.com/Lionstar22/Terraria_Items/wiki/Sticky-Grenade) |
 
 </details>
