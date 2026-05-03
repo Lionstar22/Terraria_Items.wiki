@@ -1,6 +1,6 @@
 The Poisoned Knife is a Pre-Hardmode consumable ranged [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that throws a slow moving knife with a 50% chance to poison enemies.
 
-Damage: 4
+Damage: 4.5
 
 Recipe:
 
