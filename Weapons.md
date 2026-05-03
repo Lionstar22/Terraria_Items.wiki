@@ -92,5 +92,8 @@
 |--------|
 | [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) |  
 | [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | 
+| [Grenade](https://github.com/Lionstar22/Terraria_Items/wiki/Grenade) |
+| [Bomb](https://github.com/Lionstar22/Terraria_Items/wiki/Bomb) |
+| [Dynamite](https://github.com/Lionstar22/Terraria_Items/wiki/Dynamite) |
 
 </details>
