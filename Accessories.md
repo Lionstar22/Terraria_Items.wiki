@@ -16,6 +16,8 @@ which can be opened with `/ti accessory`.
 | [Blizzard in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Blizzard-in-a-Balloon) | Increased Jump Height + Double jump | ✅ |
 | [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |✅ |
 | [Blue Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Blue-Horseshoe-Balloon)|Increased Jump Height, negates fall damage, double jump |✅ |
+| [Bundle of Balloons](https://github.com/Lionstar22/Terraria_Items/wiki/Bundle-of-Balloons) |Increased Jump Height, Quadruple Jump| ✅ |
+| [Bundle of Horseshoe Balloons](https://github.com/Lionstar22/Terraria_Items/wiki/Bundle-of-Horsehoe-Balloons)|Increased Jump Height, Quadruple Jump, Negates Fall Damage |✅ |
 | [Cloud in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Balloon) |Increased Jump Height + Double jump| ✅ |
 | [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |✅ |
 | [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|❌|
