@@ -1,4 +1,4 @@
-The Sandstorm in a Bottle is an [accessory](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories) that allows the player to perfrom an improved double jump. It has a chance to be dropped from an [Oasis Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Oasis-Crate), or can be crafted.
+The Sandstorm in a Bottle is an [accessory](https://github.com/CarsonWebb/Terraria_Items/wiki/Accessories) that allows the player to perfrom an improved double jump. It has a chance to be dropped from an [Oasis Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Oasis-Crate), or it can be crafted.
 
 Recipe:
 
