@@ -35,11 +35,13 @@ Tools are used by **right-clicking** while held in hand.
 | Tool | Description |
 |------|-------------|
 | [Amethyst Hook](https://github.com/Lionstar22/Terraria_Items/wiki/Amethyst-Hook)| Pulls in Player |
+| [Diamond Hook](https://github.com/Lionstar22/Terraria_Items/wiki/Diamond-Hook)| Pulls in Player |
 | [Emerald Hook](https://github.com/Lionstar22/Terraria_Items/wiki/Emerald-Hook) | Pulls in Player |
 | [Grappling Hook](https://github.com/Lionstar22/Terraria_Items/wiki/Grappling-Hook/_edit) | Pulls in Player |
 | [Magic Mirror](https://github.com/CarsonWebb/Terraria_Items/wiki/Magic-Mirror) |Returns user to their home |
 | [Momentum Capacitor](https://github.com/CarsonWebb/Terraria_Items/wiki/Momentum-Capacitor) | Accelerates user horizontaly|
 | [Rod of Discord](https://github.com/CarsonWebb/Terraria_Items/wiki/Rod-of-Discord) |Teleports user |
+| [Ruby Hook](https://github.com/Lionstar22/Terraria_Items/wiki/Ruby-Hook)| Pulls in Player |
 
 ##  Summons
 
