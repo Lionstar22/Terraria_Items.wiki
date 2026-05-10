@@ -1,6 +1,7 @@
 The Ruby Hook is a Pre-Hardmode movement [tool](https://github.com/Lionstar22/Terraria_Items/wiki/Tools). When used it sends out a hook, when the hook hits a block it pulls the player towards it. Hooks can be cancled by jumping.
 
 Range: 18 Blocks
+
 Speed: 1
 
 Recipe:
