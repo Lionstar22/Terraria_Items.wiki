@@ -12,13 +12,17 @@ which can be opened with `/ti accessory`.
 | Accessory | Description | Obtainable Pre-Hardmode |
 |-----------|-------------|:-----------:|
 | [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) | Provides speed boost| ✅ |
-| [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon) |Provides jump boost |✅ |
+| [Amber Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Amber-Horseshoe-Balloon) | Increased Jump Height, negates fall damage, regen when damaged| ✅ |
+| [Blizzard in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Blizzard-in-a-Balloon) | Increased Jump Height + Double jump | ✅ |
+| [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |✅ |
+| [Cloud in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Balloon) |Increased Jump Height + Double jump| ✅ |
 | [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |✅ |
 | [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|❌|
 | [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind) | Provides speed boost|✅ |
-| [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |✅ |
 | [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |✅ |
+| [Sandsotrm in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Sandstorm-in-a-Balloon)| Increased Jump Height + Double jump| ✅ |
 | [Sandstorm in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Sandstorm-in-a-Bottle) | Allows for double jump|✅ |
+| [Shiny Red Balloon](https://github.com/CarsonWebb/Terraria_Items/wiki/Shiny-Red-Balloon) |Provides jump boost |✅ |
 | [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle) |Allows for double jump |✅ |
 | [Panic Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Panic-Necklace) |Increases Speed when damaged |✅ |
 | [Sweetheart Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Sweetheart-Necklace)| Increases Speed and Regen when damaged |✅ |
