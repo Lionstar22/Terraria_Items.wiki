@@ -15,6 +15,7 @@ which can be opened with `/ti accessory`.
 | [Amber Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Amber-Horseshoe-Balloon) | Increased Jump Height, negates fall damage, regen when damaged| ✅ |
 | [Blizzard in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Blizzard-in-a-Balloon) | Increased Jump Height + Double jump | ✅ |
 | [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |✅ |
+| [Blue Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Blue-Horseshoe-Balloon)|Increased Jump Height, negates fall damage, double jump |✅ |
 | [Cloud in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Balloon) |Increased Jump Height + Double jump| ✅ |
 | [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |✅ |
 | [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|❌|
@@ -26,6 +27,8 @@ which can be opened with `/ti accessory`.
 | [Tsunami in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Tsunami-in-a-Bottle) |Allows for double jump |✅ |
 | [Panic Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Panic-Necklace) |Increases Speed when damaged |✅ |
 | [Sweetheart Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Sweetheart-Necklace)| Increases Speed and Regen when damaged |✅ |
+| [White Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/White-Horseshoe-Balloon)|Increased Jump Height, negates fall damage, double jump|✅ |
+| [Yellow Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Yellow-Horseshoe-Balloon)|Increased Jump Height, negates fall damage, double jump|✅ |
 
 ## Health and Mana
 
