@@ -1,4 +1,4 @@
-The Cloud in a Balloon is a Pre-Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that increases the players jump heigh and gives the player a double jump.
+The Cloud in a Balloon is a Pre-Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that increases the players jump height and gives the player a double jump.
 
 Recipe:
 
