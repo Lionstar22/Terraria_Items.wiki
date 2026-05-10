@@ -71,6 +71,7 @@
 | [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff) | 
 | [Thunder Zapper](https://github.com/CarsonWebb/Terraria_Items/wiki/Thunder-Zapper) | 
 | [Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff) | 
+| [Wand of Sparking](https://github.com/Lionstar22/Terraria_Items/wiki/Wand-of-Sparking) |
 | [Water Bolt](https://github.com/CarsonWebb/Terraria_Items/wiki/Water-Bolt) | 
 
 ### Hardmode Magic
