@@ -69,7 +69,10 @@ which can be opened with `/ti accessory`.
 | [Shark Tooth Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Shark-Tooth-Necklace)| Increases Attack Damage | ✅ |
 | [Cross Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Cross-Necklace)| Increases immunity frames|❌|
 | [Bee Cloak](https://github.com/Lionstar22/Terraria_Items/wiki/Bee-Cloak)| Rains down stars, regeneration when damaged|❌|
+| [Rogue Emblem](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Emblem) | Increased Rogue Damage |❌|
+| [Ruin Medallion](https://github.com/Lionstar22/Terraria_Items/wiki/Ruin-Medallion) |Increased Rogue Damage, Inceased Crit, 90% Stealth consumption|❌|
 | [Star Veil](https://github.com/Lionstar22/Terraria_Items/wiki/Star-Veil) | Rains down stars, Increases immunity frames |❌|
+| [Silencing Sheath](https://github.com/Lionstar22/Terraria_Items/wiki/Silencing-Sheath) | +Stealth, Increases Stealth Regen| ✅|
 | [Stinger Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Stinger-Necklace) | Increases Attack Damage, regeneration when damaged| ✅|
 
 ## Misc
