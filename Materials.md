@@ -29,3 +29,4 @@ Materials:
 | [Illegal Gun Parts](https://github.com/CarsonWebb/Terraria_Items/wiki/Illegal-Gun-parts) |
 | [Frost Core](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Core) |
 | [Forbidden Fragment](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidded-Fragment) |
+| [Unholy Core](https://github.com/Lionstar22/Terraria_Items/wiki/Unholy-Core) |
