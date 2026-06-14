@@ -1,4 +1,4 @@
-The Iron Francisca is a prehardmode [rogue](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Mechanics) [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that throws a gravity affected glaive. The Blazing Star is an upgrade to the [Glaive](https://github.com/Lionstar22/Terraria_Items/wiki/Glaive) that bounces and pierces more. Stealth strikes will light enemies on fire when hit.
+The Blazing Star is a prehardmode [rogue](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Mechanics) [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that throws a gravity affected glaive. The Blazing Star is an upgrade to the [Glaive](https://github.com/Lionstar22/Terraria_Items/wiki/Glaive) that bounces and pierces more. Stealth strikes will light enemies on fire when hit.
 
 Damage: 6
 
