@@ -1,0 +1,1 @@
+The Iron Francisca is a pre=hardmode rogue [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons)
