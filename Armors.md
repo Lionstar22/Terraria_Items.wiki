@@ -12,6 +12,7 @@ providing a **set bonus**. Armors cannot be enchanted and have no durability.
 | [Wizard Hat](https://github.com/CarsonWebb/Terraria_Items/wiki/Wizard-Hat) | Mage |
 | [Jungle Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Jungle-Armor) | Mage |
 | [Necro Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Necro-Armor) | Ranger |
+| [Desert Prowler Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Desert-Prowler-Armor)| Rogue |
 | [Molten Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Armor) | Melee |
 
 ## Hardmode
