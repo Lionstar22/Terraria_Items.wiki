@@ -50,6 +50,7 @@ which can be opened with `/ti accessory`.
 | Accessory | Description |Obtainable Pre-Hardmode |
 |-----------|-------------|:-----------:|
 | [Cobalt Shield](https://github.com/CarsonWebb/Terraria_Items/wiki/Cobalt-Shield) |Provides knockback immunity |✅ |
+| [Coin of Deceit](https://github.com/Lionstar22/Terraria_Items/wiki/Coin-of-Deceit) | Inceased Crit, 90% Stealth consumption|✅|
 | [Counter Scarf](https://github.com/CarsonWebb/Terraria_Items/wiki/Counter-Scarf) | Grants bonus melee damage and a dodge|✅ |
 | [Shackle](https://github.com/CarsonWebb/Terraria_Items/wiki/Shackle) | Provides damage reduction|✅ |
 | [Feral Claws](https://github.com/CarsonWebb/Terraria_Items/wiki/Feral-Claws) | Increases Attack Speed |✅ |
