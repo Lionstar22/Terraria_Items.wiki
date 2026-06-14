@@ -22,6 +22,7 @@
 | [Slap Hand](https://github.com/CarsonWebb/Terraria_Items/wiki/Slap-Hand) |
 | [Ice Sickle](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Sickle) |
 | [Caustic Edge](https://github.com/CarsonWebb/Terraria_Items/wiki/Caustic-Edge) |
+| [Life Drain](https://github.com/Lionstar22/Terraria_Items/wiki/Life-Drain)|
 | [Vampire Knives](https://github.com/CarsonWebb/Terraria_Items/wiki/Vampire-Knives) | 
 | [Excalibur](https://github.com/CarsonWebb/Terraria_Items/wiki/Excalibur) | 
 | [Christmas Tree Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Christmas-Tree-Sword) | 
