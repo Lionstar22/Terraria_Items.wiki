@@ -3,9 +3,9 @@ Desert Prowler Armor is a Pre-Hardmode set of rogue [Armor](https://github.com/C
 | Armor Piece| Bonus|Armor |
 |-----------|-------------|-------------|
 | Desert Prowler Hat | +10 Stealth, +4% Critical Strike Chance |+3 Armor |
-| Necro Breastplate | +20 Stealth, +5% Rogue Damage |+8 Armor |
-| Necro Leggings | +10 Stealth, +4% Rogue Damage |+6 Armor |
-| Necro Greaves | +10 Stealth, +4% Critical Strike Chance |+3 Armor |
+| Desert Prowler Shirt| +20 Stealth, +5% Rogue Damage |+8 Armor |
+| Desert Prowler Leggings| +10 Stealth, +4% Rogue Damage |+6 Armor |
+| Desert Prowler Pants| +10 Stealth, +4% Critical Strike Chance |+3 Armor |
 
 Recipes:
 
