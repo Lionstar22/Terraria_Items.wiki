@@ -99,9 +99,9 @@
 ### Hardmode Rogue
 | Weapon |
 |--------|
-| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) |  
-| [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | 
-| [Spiky Ball](https://github.com/Lionstar22/Terraria_Items/wiki/Spiky-Ball) |
+| [Consecrated Water](https://github.com/Lionstar22/Terraria_Items/wiki/Consecrated-Water) |  
+| [Desecrated Water](https://github.com/Lionstar22/Terraria_Items/wiki/Desecrated-Water) | 
+| [Exorcism](https://github.com/Lionstar22/Terraria_Items/wiki/Exorcism) |
 
 </details>
 
