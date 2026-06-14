@@ -86,6 +86,25 @@
 </details>
 
 <details>
+<summary><h2>Rogue</h2></summary>
+
+### Pre-Hardmode Rogue
+| Weapon |
+|--------|
+| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) |  
+| [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | 
+| [Spiky Ball](https://github.com/Lionstar22/Terraria_Items/wiki/Spiky-Ball) |
+
+### Hardmode Rogue
+| Weapon |
+|--------|
+| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) |  
+| [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | 
+| [Spiky Ball](https://github.com/Lionstar22/Terraria_Items/wiki/Spiky-Ball) |
+
+</details>
+
+<details>
 <summary><h2>Misc</h2></summary>
 
 ### Misc
