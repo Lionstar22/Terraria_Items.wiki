@@ -1,4 +1,4 @@
-Forbidden Armor is a Hardmode set of mage [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
+Forbidden Armor is a Hardmode set of mage and rogue [Armor](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors).
 
 | Armor Piece| Bonus|Armor |
 |-----------|-------------|-------------|
