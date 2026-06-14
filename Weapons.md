@@ -91,9 +91,10 @@
 ### Pre-Hardmode Rogue
 | Weapon |
 |--------|
-| [Blowpipe](https://github.com/CarsonWebb/Terraria_Items/wiki/Blowpipe) |  
-| [Snowball Cannon](https://github.com/CarsonWebb/Terraria_Items/wiki/Snowball-Cannon) | 
-| [Spiky Ball](https://github.com/Lionstar22/Terraria_Items/wiki/Spiky-Ball) |
+| [Iron Francisca](https://github.com/Lionstar22/Terraria_Items/wiki/Iron-Francisca) |  
+| [Glaive](https://github.com/Lionstar22/Terraria_Items/wiki/Glaive) | 
+| [Enchanted Axe](https://github.com/Lionstar22/Terraria_Items/wiki/Enchanted-Axe) |
+| [Blazing Star](https://github.com/Lionstar22/Terraria_Items/wiki/Blazing-Star) |
 
 ### Hardmode Rogue
 | Weapon |
