@@ -19,6 +19,7 @@
 | Weapon | 
 |--------|
 | [Breaker Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Breaker-Blade) |
+| [Brimlash](https://github.com/Lionstar22/Terraria_Items/wiki/Brimlash) |
 | [Slap Hand](https://github.com/CarsonWebb/Terraria_Items/wiki/Slap-Hand) |
 | [Ice Sickle](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Sickle) |
 | [Caustic Edge](https://github.com/CarsonWebb/Terraria_Items/wiki/Caustic-Edge) |
