@@ -21,6 +21,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 | [Fishing Crates](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates) | Loot crates obtained through fishing |
 | [Hardmode](https://github.com/CarsonWebb/Terraria_Items/wiki/Hardmode)| Increases overall world difficulty |
 | [Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) | Crafting ingredients and resources |
+| [Potions](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) | Custom Potions |
 | [Rogue Mechanics](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Mechanics) | Description of Rogue and Stealth Mechanics |
 | [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) | Utility items |
 | [Vanity](https://github.com/CarsonWebb/Terraria_Items/wiki/Vanity) | Vanity System and vanity items|
