@@ -1,1 +1,1 @@
-# Custom potions give the player buff that last for a certain amount of time. These buff dissapear if the player leaves or if the server restarts. There is not currently a way to track how much time is left on a potion. 
+### Custom potions give the player buff that last for a certain amount of time. These buff dissapear if the player leaves or if the server restarts. There is not currently a way to track how much time is left on a potion. 
