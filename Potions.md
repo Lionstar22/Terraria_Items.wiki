@@ -4,3 +4,4 @@
 | Potion | Effect | Duration |
 |-------|---------|----------|
 | [Ironskin Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Ironskin-Potion) | +4 Armor | 8:00 |
+| [Titan Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Titan-Potion) | Increased Knockback | 8:00 |
