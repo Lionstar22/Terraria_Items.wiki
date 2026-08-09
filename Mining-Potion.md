@@ -1,4 +1,4 @@
-The Mining potion grants increased mine speed for 10 minutes.
+The Mining (potion)[https://github.com/Lionstar22/Terraria_Items/wiki/Potions] grants increased mine speed for 10 minutes.
 
 ShapelessRecipe: 
 
