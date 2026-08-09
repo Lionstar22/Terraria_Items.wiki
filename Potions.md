@@ -8,6 +8,10 @@
 | [Titan Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Titan-Potion) | Increased Knockback | 8:00 |
 | [Mining Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Mining-Potion) | Increased Mining Speed | 10:00 |
 | [Builder Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Builder-Potion) | +2 block INteraction Range | 30:00 |
+| [Magic Power Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Power-Potion) | +20% Magic Damage | 4:00 |
+| [Endurance Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Endurance-Potion) | +10% Damage Reduction | 4:00 |
+| [Rage Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Rage-Potion) | +10% Crit Chance | 4:00 |
+| [Wrath Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Wrath-Potion) | +10% Damage | 4:00 |
 
 ## Mana Potions
 
