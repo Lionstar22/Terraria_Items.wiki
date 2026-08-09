@@ -14,15 +14,6 @@ Tools are used by **right-clicking** while held in hand.
 | [Sitting Duck's Fishing Pole](https://github.com/Lionstar22/Terraria_Items/wiki/Sitting-Duck's-Fishing-Pole) |
 | [Golden Fishing Rod](https://github.com/Lionstar22/Terraria_Items/wiki/Golden-Fishing-Rod) |
 
-##  Potions
-
-| Potion | Description |
-|------|-------------|
-| [Lesser Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Lesser-Mana-Potion) | +50 Mana |
-| [Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Mana-Potion) | +100 Mana |
-| [Greater Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Greater-Mana-Potion) | +200 Mana |
-| [Super Mana Potion](https://github.com/CarsonWebb/Terraria_Items/wiki/Super-Mana-Potion) | +300 Mana |
-
 ##  Mining
 
 | Tool | Description |
