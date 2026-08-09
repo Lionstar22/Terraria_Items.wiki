@@ -1,4 +1,4 @@
-The Ironskin (potion)[https://github.com/Lionstar22/Terraria_Items/wiki/Potions] grants +4 Armor for 8 minutes.
+The Ironskin [potion](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) grants +4 Armor for 8 minutes.
 
 ShapelessRecipe: 
 
