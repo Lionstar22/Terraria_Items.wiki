@@ -1,4 +1,4 @@
-The Ironskin [potion](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) grants increased knockback for 8 minutes.
+The Titan [potion](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) grants increased knockback for 8 minutes.
 
 Shapeless  Recipe: 
 
