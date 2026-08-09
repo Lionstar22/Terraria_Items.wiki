@@ -1,4 +1,4 @@
-The Mana Potion is a [consumable](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) that restores 100 of a players mana.
+The Mana Potion is a [potion](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) that restores 100 of a players mana.
 
 Shapeless Recipes:
 
