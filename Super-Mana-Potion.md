@@ -1,4 +1,4 @@
-The Super Mana Potion is a Hardmode [consumable](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) that restores 300 of a players mana.
+The Super Mana Potion is a Hardmode [potion](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) that restores 300 of a players mana.
 
 Shapeless Recipes:
 
