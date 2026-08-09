@@ -1,4 +1,4 @@
-The Builderpotion grants +2 block interaction range for 30 minutes.
+The Builder (potion)[https://github.com/Lionstar22/Terraria_Items/wiki/Potions] grants +2 block interaction range for 30 minutes.
 
 ShapelessRecipe: 
 
