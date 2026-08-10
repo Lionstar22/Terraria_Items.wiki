@@ -18,7 +18,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 | [Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses) | Bosses and their drops |
 | [Enemies](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies)| Different enemies|
 | [Events](https://github.com/Lionstar22/Terraria_Items/wiki/Events) | Events that can occur in the world |
-| [Fishing](https://github.com/CarsonWebb/Terraria_Items/wiki/Fishing-Crates) | Loot crates obtained through fishing |
+| [Fishing](https://github.com/Lionstar22/Terraria_Items/wiki/Fishing) | Loot crates obtained through fishing |
 | [Hardmode](https://github.com/CarsonWebb/Terraria_Items/wiki/Hardmode)| Increases overall world difficulty |
 | [Materials](https://github.com/CarsonWebb/Terraria_Items/wiki/Materials) | Crafting ingredients and resources |
 | [Potions](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) | Custom Potions |
