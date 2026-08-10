@@ -6,8 +6,6 @@ Fishing crates have a flat **7.5% chance** of being fished up, regardless of Luc
 Certain crates can only be fished up in specific biomes. Crates can be right-clicked to open, 
 dropping their contents on the ground.
 
----
-
 ## Any Biome
 
 | Crate |
