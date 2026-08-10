@@ -30,3 +30,6 @@ Materials:
 | [Frost Core](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Core) |
 | [Forbidden Fragment](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidded-Fragment) |
 | [Unholy Core](https://github.com/Lionstar22/Terraria_Items/wiki/Unholy-Core) |
+| [Armored Cavefish](https://github.com/Lionstar22/Terraria_Items/wiki/Armored-Cavefish) |
+| [Ebonkoi](https://github.com/Lionstar22/Terraria_Items/wiki/Ebonkoi) |
+| [Hemopiranha](https://github.com/Lionstar22/Terraria_Items/wiki/Hemopiranha) |
