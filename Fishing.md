@@ -1,6 +1,6 @@
 ---
 
-## Crates
+# Crates
 
 Fishing crates have a flat **7.5% chance** of being fished up, regardless of Luck of the Sea. 
 Certain crates can only be fished up in specific biomes. Crates can be right-clicked to open, 
@@ -27,3 +27,12 @@ dropping their contents on the ground.
 | [Ocean Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Ocean-Crate) | Ocean Biomes|
 | [Sky Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Sky-Crate) |Above Y= 175|
 | [Jungle Crate](https://github.com/CarsonWebb/Terraria_Items/wiki/Jungle-Crate) |Jungle Biomes |
+
+---
+
+# Fish
+
+Some fish have a 10% to be fished up when the player meets certain conditions.
+
+---
+
