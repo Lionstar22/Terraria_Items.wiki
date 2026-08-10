@@ -31,5 +31,9 @@ dropping their contents on the ground.
 
 Some fish have a 10% to be fished up when the player meets certain conditions.
 
----
+| Fish | Location |
+|------|----------|
+| [Armored Cavefish](https://github.com/Lionstar22/Terraria_Items/wiki/Armored-Cavefish) | Under Y-Lever 45 |
+| [Ebonkoi](https://github.com/Lionstar22/Terraria_Items/wiki/Ebonkoi) | Mangrove Swamp |
+| [Hemopiranha](https://github.com/Lionstar22/Terraria_Items/wiki/Hemopiranha) | Mushroom Fields |
 
