@@ -1,11 +1,11 @@
-The Sand Elemental is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) found in desert biomes during rain/thunder. There it has a 5% chance to replace a skeleton. It has a large amount of health and damage, as well as shooting out dust devils.
+The Sand Elemental is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) found in desert biomes during rain/thunder. There it has a 7.5% chance to replace a skeleton. It has a large amount of health and damage, as well as shooting out dust devils.
 
 **Biomes:**
 - Desert
 - Badlands
 - Eroded Badlands
 
-Health: 200
+Health: 300
 
 | Drops| Drop Rate|
 |-----------|-------------|
