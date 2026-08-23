@@ -17,7 +17,7 @@
 
 | Food | Effect | Duration |
 |--------|---------|-------|
-| 
+| [Apple Juice](https://github.com/Lionstar22/Terraria_Items/wiki/Apple-Juice) | [Well Fed](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs) | 10:00 |
 
 ## Mana Potions
 
