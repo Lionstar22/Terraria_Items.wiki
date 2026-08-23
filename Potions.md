@@ -13,6 +13,12 @@
 | [Rage Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Rage-Potion) | +10% Crit Chance | 4:00 |
 | [Wrath Potion](https://github.com/Lionstar22/Terraria_Items/wiki/Wrath-Potion) | +10% Damage | 4:00 |
 
+## Food
+
+| Food | Effect | Duration |
+|--------|---------|-------|
+| 
+
 ## Mana Potions
 
 | Potion | Description |
