@@ -1,3 +1,5 @@
+Buffs given from certain [foods](https://github.com/Lionstar22/Terraria_Items/wiki/Potions)
+
 | Stat | Well Fed | Plenty Satisfied | Exquisitely Stuffed |
 | -----|------|------|------|
 | Armor | +1 | +2 | +4 |
