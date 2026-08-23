@@ -1,4 +1,4 @@
-The Ice Golem is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) found on the surface in snowy biomes while its raining/snowing. There it has a 5% chance to replace a skeleton. It has a large amount of health and damage, as well as shooting icy lasers.
+The Ice Golem is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) found on the surface in snowy biomes while its raining/snowing. There it has a 7.5% chance to replace a skeleton. It has a large amount of health and damage, as well as shooting icy lasers.
 
 **Biomes:**
 - Snowy Taiga
@@ -11,7 +11,7 @@ The Ice Golem is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items
 - Ice Spikes
 - Snowy Beach
 
-Health: 150
+Health: 250
 
 | Drops| Drop Rate|
 |-----------|-------------|
