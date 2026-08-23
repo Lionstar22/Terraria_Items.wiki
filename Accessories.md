@@ -20,6 +20,7 @@ which can be opened with `/ti accessory`.
 | [Bundle of Horseshoe Balloons](https://github.com/Lionstar22/Terraria_Items/wiki/Bundle-of-Horsehoe-Balloons)|Increased Jump Height, Quadruple Jump, Negates Fall Damage |✅ |
 | [Cloud in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Balloon) |Increased Jump Height + Double jump| ✅ |
 | [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |✅ |
+| [Crossed Heart Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Crossed-Heart-Necklace)| Increased immunity frames, speed when damaged| ❌|
 | [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|❌|
 | [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind) | Provides speed boost|✅ |
 | [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |✅ |
