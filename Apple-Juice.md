@@ -1,4 +1,4 @@
-Apple Juice is a [food](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) item that gives the player the Well Fed buff.
+Apple Juice is a [food](https://github.com/Lionstar22/Terraria_Items/wiki/Potions) item that gives the player the [Well Fed](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs) buff.
 
 Shapeless Recipe:
 
