@@ -52,7 +52,7 @@
 ### Hardmode Ranger
 | Weapon |
 |--------|
-| [Brimstone Fury}(https://github.com/Lionstar22/Terraria_Items/wiki/Brimstone-Fury) |
+| [Brimstone Fury](https://github.com/Lionstar22/Terraria_Items/wiki/Brimstone-Fury) |
 | [Clockwork Assault Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Clockwork-Assault-Rifle) |
 | [Daedalus Stormbow](https://github.com/CarsonWebb/Terraria_Items/wiki/Daedalus-Stormbow) | 
 | [Pulse Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Pulse-Bow) | 
