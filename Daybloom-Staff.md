@@ -1,7 +1,6 @@
 The Daybloom Staff is a Pre-Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots 4 daybloom pellets.
 
 Damage: 1.5
-
 Mana Cost: 5 
 
 Recipe:
