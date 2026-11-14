@@ -99,6 +99,8 @@
 ### Pre-Hardmode Rogue
 | Weapon |
 |--------|
+| [Ashen Stalactite](https://github.com/Lionstar22/Terraria_Items/wiki/Ashen-Stalactite) |
+| [Infernal Kris](https://github.com/Lionstar22/Terraria_Items/wiki/Infernal-Kris) |
 | [Iron Francisca](https://github.com/Lionstar22/Terraria_Items/wiki/Iron-Francisca) |  
 | [Glaive](https://github.com/Lionstar22/Terraria_Items/wiki/Glaive) | 
 | [Enchanted Axe](https://github.com/Lionstar22/Terraria_Items/wiki/Enchanted-Axe) |
