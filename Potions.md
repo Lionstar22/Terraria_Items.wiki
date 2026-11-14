@@ -18,7 +18,7 @@
 | Food | Effect | Duration |
 |--------|---------|-------|
 | [Apple Juice](https://github.com/Lionstar22/Terraria_Items/wiki/Apple-Juice) | [Well Fed](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs) | 10:00 |
-| [Fruit Salad](https://github.com/Lionstar22/Terraria_Items/wiki/Fruit-Salad) | [Well Fed](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs) | 10:00 |
+| [Fruit Salad](https://github.com/Lionstar22/Terraria_Items/wiki/Fruit-Salad) | [Well Fed](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs) | 25:00 |
 | [Monster Lasagna](https://github.com/Lionstar22/Terraria_Items/wiki/Monster-Lasagna)| [Plenty Satisfied](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs)| 8:00 |
 | [Seafood Dinner](https://github.com/Lionstar22/Terraria_Items/wiki/Seafood-Dinner) | [Plenty Satisfied](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs)| 14:00 |
 | [Golden Delight](https://github.com/Lionstar22/Terraria_Items/wiki/Golden-Delight) | [Exquisitely Stuffed](https://github.com/Lionstar22/Terraria_Items/wiki/Food-Buffs) | 30:00|
