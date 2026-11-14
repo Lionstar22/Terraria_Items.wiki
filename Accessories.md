@@ -21,6 +21,8 @@ which can be opened with `/ti accessory`.
 | [Cloud in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Balloon) |Increased Jump Height + Double jump| ✅ |
 | [Cloud in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Cloud-in-a-Bottle) |Allows for double jump |✅ |
 | [Crossed Heart Necklace](https://github.com/Lionstar22/Terraria_Items/wiki/Crossed-Heart-Necklace)| Increased immunity frames, speed when damaged| ❌|
+| [Diving Gear](https://github.com/Lionstar22/Terraria_Items/wiki/Diving-Gear) |Allows for increased mobility in water, more breath|✅ |
+| [Diving Helmet](https://github.com/Lionstar22/Terraria_Items/wiki/Diving-Helmet)|More breath underwater|✅ |
 | [Neptune's Shell](https://github.com/CarsonWebb/Terraria_Items/wiki/Neptunes-Shell) |Grants water breathing and increased mobility in water|❌|
 | [Anklet of the Wind](https://github.com/CarsonWebb/Terraria_Items/wiki/Anklet-of-the-Wind) | Provides speed boost|✅ |
 | [Flipper](https://github.com/CarsonWebb/Terraria_Items/wiki/Flipper) |Allows for increased mobility in water |✅ |
