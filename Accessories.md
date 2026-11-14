@@ -85,6 +85,7 @@ which can be opened with `/ti accessory`.
 | [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
 | [Obsidian Horseshoe](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Horseshoe)| Prevents fire and fall damage|✅ |
 | [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull) |Prevents fire damage |✅ |
+| [Obsidian Skull Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Skull-Rose) |Reduces lava damage, negates fire damage |✅ |
 | [Obsidian Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Rose) |Reduces lava damage |✅ |
 | [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar) | Grants poison immunity|❌|
 | [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold) |Grants darkness and blindess immunity |❌|
