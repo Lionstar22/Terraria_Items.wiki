@@ -82,6 +82,7 @@ which can be opened with `/ti accessory`.
 |-----------|-------------|:-----------:|
 | [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
+| [Extendo Grip](https://github.com/Lionstar22/Terraria_Items/wiki/Extendo-Grip/_edit) | Increases block interaction range |✅ |
 | [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
 | [Magma Skull](https://github.com/Lionstar22/Terraria_Items/wiki/Magma-Skull)| Grants fire resistance, and negates fire damage|✅ |
 | [Molten Skull Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Molten-Skull-Rose) |Grants fire resistance, halves lava damage, and negates fire damage|✅ |
@@ -92,5 +93,6 @@ which can be opened with `/ti accessory`.
 | [Bezoar](https://github.com/CarsonWebb/Terraria_Items/wiki/Bezoar) | Grants poison immunity|❌|
 | [Blindfold](https://github.com/CarsonWebb/Terraria_Items/wiki/Blindfold) |Grants darkness and blindess immunity |❌|
 | [Fast Clock](https://github.com/CarsonWebb/Terraria_Items/wiki/Fast-Clock) |Grants slowness immunity |❌|
+| [Toolbelt](https://github.com/Lionstar22/Terraria_Items/wiki/Toolbelt)| Increases block interaction range |✅ |
 | [Vitamins](https://github.com/CarsonWebb/Terraria_Items/wiki/Vitamins) | Grants weakness immunity|❌|
 | [Night Vision Goggles](https://github.com/CarsonWebb/Terraria_Items/wiki/Night-Vision-Goggles) |Grants night vision |✅ |
