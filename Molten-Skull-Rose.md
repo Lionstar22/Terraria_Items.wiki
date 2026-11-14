@@ -1,6 +1,6 @@
 The Molten Skull Rose is a Pre-Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that grants 7 seconds of fire resistance when the wearer gets damaged by lava, halves lava damage, and negates fire damage.
 
-Recipes:
+Shapleless Recipes:
 
 <img width="592" height="283" alt="2026-11-14_14 54 01" src="https://github.com/user-attachments/assets/abea9051-6352-46d7-97b7-c6fed2ec1781" />
 
