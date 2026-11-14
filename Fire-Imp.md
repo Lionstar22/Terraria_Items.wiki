@@ -4,6 +4,6 @@ Health: 30
 
 | Drops| Drop Rate|
 |-----------|-------------|
-| [Obsidian Rose](https://github.com/CarsonWebb/Terraria_Items/wiki/Wizard-Hat) | 5% |
+| [Obsidian Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Rose) | 5% |
 
 <img width="581" height="858" alt="2026-11-14_13 33 37" src="https://github.com/user-attachments/assets/c9ed77ee-9889-4aab-b5f1-7f0c731072bc" />
