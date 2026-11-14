@@ -70,6 +70,7 @@
 | Weapon |
 |--------|
 | [Amethyst Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Amethyst-Staff) | 
+| [Daybloom Staff](https://github.com/Lionstar22/Terraria_Items/wiki/Daybloom-Staff) |
 | [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff) | 
 | [Thunder Zapper](https://github.com/CarsonWebb/Terraria_Items/wiki/Thunder-Zapper) | 
 | [Icicle Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Icicle-Staff) | 
