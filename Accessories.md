@@ -84,6 +84,7 @@ which can be opened with `/ti accessory`.
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
 | [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
 | [Magma Skull](https://github.com/Lionstar22/Terraria_Items/wiki/Magma-Skull)| Grants fire resistance, and negates fire damage|✅ |
+| [Molten Skull Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Molten-Skull-Rose) |Grants fire resistance, halves lava damage, and negates fire damage|✅ |
 | [Obsidian Horseshoe](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Horseshoe)| Prevents fire and fall damage|✅ |
 | [Obsidian Skull](https://github.com/CarsonWebb/Terraria_Items/wiki/Obsidian-Skull) |Prevents fire damage |✅ |
 | [Obsidian Skull Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Skull-Rose) |Reduces lava damage, negates fire damage |✅ |
