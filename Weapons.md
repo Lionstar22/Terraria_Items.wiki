@@ -107,6 +107,7 @@
 ### Hardmode Rogue
 | Weapon |
 |--------|
+| [Brimblade](https://github.com/Lionstar22/Terraria_Items/wiki/Brimblade) |
 | [Consecrated Water](https://github.com/Lionstar22/Terraria_Items/wiki/Consecrated-Water) |  
 | [Desecrated Water](https://github.com/Lionstar22/Terraria_Items/wiki/Desecrated-Water) | 
 | [Exorcism](https://github.com/Lionstar22/Terraria_Items/wiki/Exorcism) |
