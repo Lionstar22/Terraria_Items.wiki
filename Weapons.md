@@ -83,6 +83,7 @@
 ### Hardmode Magic
 | Weapon | 
 |--------|
+| [Brimrose Staff](https://github.com/Lionstar22/Terraria_Items/wiki/Brimrose-Staff) |
 | [Laser Rifle](https://github.com/CarsonWebb/Terraria_Items/wiki/Laser-Rifle) |
 | [Meteor Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Meteor-Staff) | 
 | [Bubble Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Bubble-Gun) | 
