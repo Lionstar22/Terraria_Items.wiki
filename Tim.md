@@ -1,4 +1,4 @@
-Tim is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) that is found deep underground. Tim is stationary and shoots magic bolts at the player. It has a 3% chance to replaces a regular skeleton anywhere below Y-Level 0.
+Tim is an [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) that is found deep underground. Tim is stationary and shoots magic bolts and teleports around the player. It has a 3% chance to replaces a regular skeleton anywhere below Y-Level 0.
 
 Health: 40
 
