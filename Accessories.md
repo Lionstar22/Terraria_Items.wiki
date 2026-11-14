@@ -82,7 +82,7 @@ which can be opened with `/ti accessory`.
 |-----------|-------------|:-----------:|
 | [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
-| [Extendo Grip](https://github.com/Lionstar22/Terraria_Items/wiki/Extendo-Grip/_edit) | Increases block interaction range |✅ |
+| [Extendo Grip](https://github.com/Lionstar22/Terraria_Items/wiki/Extendo-Grip) | Increases block interaction range |✅ |
 | [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
 | [Magma Skull](https://github.com/Lionstar22/Terraria_Items/wiki/Magma-Skull)| Grants fire resistance, and negates fire damage|✅ |
 | [Molten Skull Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Molten-Skull-Rose) |Grants fire resistance, halves lava damage, and negates fire damage|✅ |
