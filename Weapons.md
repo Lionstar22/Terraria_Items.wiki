@@ -18,6 +18,7 @@
 ### Hardmode Melee
 | Weapon | 
 |--------|
+| [Beam Sword](https://github.com/Lionstar22/Terraria_Items/wiki/Beam-Sword) |
 | [Breaker Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Breaker-Blade) |
 | [Brimlash](https://github.com/Lionstar22/Terraria_Items/wiki/Brimlash) |
 | [Slap Hand](https://github.com/CarsonWebb/Terraria_Items/wiki/Slap-Hand) |
