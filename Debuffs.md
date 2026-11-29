@@ -3,3 +3,4 @@
 | Debuff | Effect|
 |--------|-------|
 | [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor) | Halves Armor |
+|[Eutrophication](https://github.com/Lionstar22/Terraria_Items/wiki/Eutrophication)|Stuns|
