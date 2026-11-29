@@ -16,6 +16,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 | [Armors](https://github.com/CarsonWebb/Terraria_Items/wiki/Armors) | Armor sets |
 | [Blocks](https://github.com/CarsonWebb/Terraria_Items/wiki/Blocks) | Placeable blocks |
 | [Bosses](https://github.com/CarsonWebb/Terraria_Items/wiki/Bosses) | Bosses and their drops |
+| [Debuffs](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) | Custom Debuffs |
 | [Enemies](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies)| Different enemies|
 | [Events](https://github.com/Lionstar22/Terraria_Items/wiki/Events) | Events that can occur in the world |
 | [Fishing](https://github.com/Lionstar22/Terraria_Items/wiki/Fishing) | Loot crates obtained through fishing |
