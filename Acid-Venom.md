@@ -1,0 +1,1 @@
+Acid Venom is a [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) that deals 4 dps.
