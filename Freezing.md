@@ -1,0 +1,1 @@
+Freezing is a [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) that stuns its target. It can be prevented with the [Handwarmer](https://github.com/Lionstar22/Terraria_Items/wiki/Handwarmer).
