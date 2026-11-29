@@ -1,4 +1,4 @@
-The Ankh Shield is a Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that grants the player immunity knockback, fire damage, as well as poison, weakness, slowness, darkness, and blindness.
+The Ankh Shield is a Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that grants the player immunity knockback, fire damage, as well as poison, weakness, slowness, darkness, blindness, [Bleed](https://github.com/Lionstar22/Terraria_Items/wiki/Bleed), and [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor).
 
 +4 Armor
 
