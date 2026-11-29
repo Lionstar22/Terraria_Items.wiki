@@ -11,5 +11,5 @@ Recipe:
 
 <img width="598" height="286" alt="2026-11-29_15 27 46" src="https://github.com/user-attachments/assets/31c430e4-236e-48b3-bd32-3e3a6dbf205e" />
 
-<img width="594" height="284" alt="2026-11-29_15 28 47" src="https://github.com/user-attachments/assets/5fbb13ff-cec5-44d5-8f6f-a6479e9e5b10" />
+<img width="594" height="284" alt="2026-11-29_15 28 47" src="https://github.com/user-attachments/assets/5fbb13ff-cec5-44d5-8e6f-a6479e9e5b10" />
 
