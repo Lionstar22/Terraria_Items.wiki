@@ -28,8 +28,7 @@ providing a **set bonus**. Armors cannot be enchanted and have no durability.
 
 | Elytra |
 |--------|
-| [Depriciated - Shadow Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Shadow-Elytra) | 
-| [Depriciated - Molten Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Elytra) | 
+| [Mollusk Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Mollusk-Elytra)|
 | [Frost Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Elytra) |
 | [Forbidden Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidden-Elytra) |
 | [Hallowed Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Elytra) | 
