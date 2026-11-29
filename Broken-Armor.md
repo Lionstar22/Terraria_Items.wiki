@@ -1,1 +1,1 @@
-The Broken Armor [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) halves the targets overall armor. It can be prevented with [Armor Polish](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Polish).
+The Broken Armor [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) halves the targets overall armor. It can be prevented with [Armor Polish](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Polish) or its upgrades.
