@@ -1,0 +1,1 @@
+Bleed is a [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) that deals 1 dps and disables any health regeneration while active. 
