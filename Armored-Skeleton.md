@@ -4,6 +4,6 @@ Health: 45
 
 | Drops| Drop Rate|
 |-----------|-------------|
-|  | 3% |
+| [Armor Polish](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Polish) | 3% |
 
 <img width="573" height="795" alt="2026-11-29_14 52 39" src="https://github.com/user-attachments/assets/7d971313-ed5e-4360-9805-8e781cd93a77" />
