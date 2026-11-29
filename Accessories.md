@@ -85,12 +85,14 @@ which can be opened with `/ti accessory`.
 | [Adhesive Bandage](https://github.com/Lionstar22/Terraria_Items/wiki/Adhesive-Bandage) | Grants Immunity to [Bleed](https://github.com/Lionstar22/Terraria_Items/wiki/Bleed)|❌|
 | [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
+| [Armor Bracing](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Bracing)|Grants Immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor, Weakness)|❌|
 | [Armor Polish](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Polish) | Grants Immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor)|❌|
 | [Extendo Grip](https://github.com/Lionstar22/Terraria_Items/wiki/Extendo-Grip) | Increases block interaction range |✅ |
 | [Handwarmer](https://github.com/Lionstar22/Terraria_Items/wiki/Handwarmer) | Grants immunity to freezing|✅ |
 | [Lava Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Lava-Charm) | Grants fire resistance |✅ |
 | [Lucky Horseshoe](https://github.com/CarsonWebb/Terraria_Items/wiki/Lucky-Horseshoe) | Prevents fall damage|✅ |
 | [Magma Skull](https://github.com/Lionstar22/Terraria_Items/wiki/Magma-Skull)| Grants fire resistance, and negates fire damage|✅ |
+| [Medicated Bandage](https://github.com/Lionstar22/Terraria_Items/wiki/Medicated-Bandage)|Grants Immunity to [Bleed](https://github.com/Lionstar22/Terraria_Items/wiki/Bleed), Poison|❌|
 | [Molten Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Molten-Charm)|Grants fire resistance, and negates fire damage|✅ |
 | [Molten Skull Rose](https://github.com/Lionstar22/Terraria_Items/wiki/Molten-Skull-Rose) |Grants fire resistance, halves lava damage, and negates fire damage|✅ |
 | [Obsidian Horseshoe](https://github.com/Lionstar22/Terraria_Items/wiki/Obsidian-Horseshoe)| Prevents fire and fall damage|✅ |
