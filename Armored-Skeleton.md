@@ -1,4 +1,4 @@
-The Armored Skeleton is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) found underground below Y-Level 60. When attacking it has a 16% chance to apply the [Broken Armor] debuff. It has a 25% chance to replace skeletons.
+The Armored Skeleton is a Hardmode [Enemy](https://github.com/CarsonWebb/Terraria_Items/wiki/Enemies) found underground below Y-Level 60. When attacking it has a 16% chance to apply the [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor) debuff. It has a 25% chance to replace skeletons.
 
 Health: 45
 
