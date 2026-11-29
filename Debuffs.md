@@ -1,1 +1,1 @@
-*** Debuffs ***
+***Debuffs***
