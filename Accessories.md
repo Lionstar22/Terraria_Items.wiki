@@ -82,6 +82,7 @@ which can be opened with `/ti accessory`.
 
 | Accessory | Description |Obtainable Pre-Hardmode |
 |-----------|-------------|:-----------:|
+| [Adhesive Bandage](https://github.com/Lionstar22/Terraria_Items/wiki/Adhesive-Bandage) | Grants Immunity to [Bleed](https://github.com/Lionstar22/Terraria_Items/wiki/Bleed)|❌|
 | [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
 | [Armor Polish](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Polish) | Grants Immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor)|❌|
