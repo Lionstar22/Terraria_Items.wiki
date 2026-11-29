@@ -1,0 +1,1 @@
+The Broken Armor [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) halves the targets overall armor. It can be prevented with [
