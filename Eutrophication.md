@@ -1,0 +1,1 @@
+The Eutrophication [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) stuns targets in place.
