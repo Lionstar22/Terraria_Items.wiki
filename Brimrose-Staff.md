@@ -1,6 +1,6 @@
 The Brimrose Staff is a Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots a spread of brimstone beams that fork out from eachother.
 
-Damage: 5
+Damage: 7
 
 Mana Cost: 12 
 
