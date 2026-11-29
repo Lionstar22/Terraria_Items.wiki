@@ -100,6 +100,7 @@
 | Weapon |
 |--------|
 | [Ashen Stalactite](https://github.com/Lionstar22/Terraria_Items/wiki/Ashen-Stalactite) |
+| [Crystalline](https://github.com/Lionstar22/Terraria_Items/wiki/Crystalline) |
 | [Infernal Kris](https://github.com/Lionstar22/Terraria_Items/wiki/Infernal-Kris) |
 | [Iron Francisca](https://github.com/Lionstar22/Terraria_Items/wiki/Iron-Francisca) |  
 | [Glaive](https://github.com/Lionstar22/Terraria_Items/wiki/Glaive) | 
@@ -113,6 +114,7 @@
 | [Consecrated Water](https://github.com/Lionstar22/Terraria_Items/wiki/Consecrated-Water) |  
 | [Desecrated Water](https://github.com/Lionstar22/Terraria_Items/wiki/Desecrated-Water) | 
 | [Exorcism](https://github.com/Lionstar22/Terraria_Items/wiki/Exorcism) |
+| [Prismalline](https://github.com/Lionstar22/Terraria_Items/wiki/Prismalline) |
 
 </details>
 
