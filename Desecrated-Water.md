@@ -1,4 +1,4 @@
-Desecrated Water is a hardmode [rogue](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Mechanics) [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that tosses a bottle which explodes into 5 bubbles that home in on enemies and pass through blocks. Stealth strikes release 12 bubbles instead of 5.
+Desecrated Water is a hardmode [rogue](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Mechanics) [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that tosses a bottle which explodes into 5 bubbles that home in on enemies and pass through blocks. Stealth strikes release 12 bubbles instead of 5. Bubbles inflict [Ichor](https://github.com/Lionstar22/Terraria_Items/wiki/Ichor) for 3 seconds.
 
 Damage: 2
 
