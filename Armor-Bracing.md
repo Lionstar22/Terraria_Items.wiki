@@ -1,4 +1,4 @@
-Armor Bracing is a Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that provides immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor) and weakness.
+Armor Bracing is a Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that provides immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor) and Weakness.
 
 Shapeless Recipe:
 
