@@ -1,0 +1,1 @@
+Ichor is a [debuff](https://github.com/Lionstar22/Terraria_Items/wiki/Debuffs) that removes 10 armor from its target.
