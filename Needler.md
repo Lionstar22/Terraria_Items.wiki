@@ -1,4 +1,4 @@
-The Needler is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons/_edit) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). The Needler converts bullets into poison darts that inflict [Acid Venom](https://github.com/Lionstar22/Terraria_Items/wiki/Acid-Venom) for 1.5 seconds.
+The Needler is a [weapon](https://github.com/Lionstar22/Terraria_Items/wiki/Weapons) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). The Needler converts bullets into poison darts that inflict [Acid Venom](https://github.com/Lionstar22/Terraria_Items/wiki/Acid-Venom) for 1.5 seconds.
 
 Recipe:
 
