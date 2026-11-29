@@ -29,6 +29,7 @@ Materials:
 | [Illegal Gun Parts](https://github.com/CarsonWebb/Terraria_Items/wiki/Illegal-Gun-parts) |
 | [Frost Core](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Core) |
 | [Forbidden Fragment](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidded-Fragment) |
+| [Mollusk Husk](https://github.com/Lionstar22/Terraria_Items/wiki/Mollusk-Husk) |
 | [Unholy Core](https://github.com/Lionstar22/Terraria_Items/wiki/Unholy-Core) |
 | [Armored Cavefish](https://github.com/Lionstar22/Terraria_Items/wiki/Armored-Cavefish) |
 | [Ebonkoi](https://github.com/Lionstar22/Terraria_Items/wiki/Ebonkoi) |
