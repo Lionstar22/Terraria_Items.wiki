@@ -1,5 +1,7 @@
 The Beam Sword is a Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that fire a beam projectile that bounces and pierces. 
 
+Damage: 10
+
 | Dropped from| Chance|
 |-----------|---------|
 |[Armored Skeleton](https://github.com/Lionstar22/Terraria_Items/wiki/Armored-Skeleton)| 1%|
