@@ -7,3 +7,4 @@
 | [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor) | Halves Armor |
 |[Eutrophication](https://github.com/Lionstar22/Terraria_Items/wiki/Eutrophication)|Stuns|
 | [Freezing](https://github.com/Lionstar22/Terraria_Items/wiki/Freezing) | Stuns |
+| [Ichor](https://github.com/Lionstar22/Terraria_Items/wiki/Ichor) | Armor Reduction|
