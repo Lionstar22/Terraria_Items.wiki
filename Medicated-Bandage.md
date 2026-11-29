@@ -1,4 +1,4 @@
-The Medicated Bandage is a Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that provides immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Bleed) and Poison.
+The Medicated Bandage is a Hardmode [accessory](https://github.com/Lionstar22/Terraria_Items/wiki/Accessories) that provides immunity to [Bleed](https://github.com/Lionstar22/Terraria_Items/wiki/Bleed) and Poison.
 
 Shapeless Recipe:
 
