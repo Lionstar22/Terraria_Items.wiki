@@ -84,6 +84,7 @@ which can be opened with `/ti accessory`.
 |-----------|-------------|:-----------:|
 | [Ancient Fossil](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Fossil) |Increases mining speed |✅ |
 | [Ancient Chisel](https://github.com/CarsonWebb/Terraria_Items/wiki/Ancient-Chisel) |Increases mining speed |✅ |
+| [Armor Polish](https://github.com/Lionstar22/Terraria_Items/wiki/Armor-Polish) | Grants Immunity to [Broken Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Broken-Armor)|❌|
 | [Extendo Grip](https://github.com/Lionstar22/Terraria_Items/wiki/Extendo-Grip) | Increases block interaction range |✅ |
 | [Handwarmer](https://github.com/Lionstar22/Terraria_Items/wiki/Handwarmer) | Grants immunity to freezing|✅ |
 | [Lava Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Lava-Charm) | Grants fire resistance |✅ |
