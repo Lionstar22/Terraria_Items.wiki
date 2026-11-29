@@ -33,3 +33,4 @@ providing a **set bonus**. Armors cannot be enchanted and have no durability.
 | [Frost Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Frost-Elytra) |
 | [Forbidden Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Forbidden-Elytra) |
 | [Hallowed Elytra](https://github.com/CarsonWebb/Terraria_Items/wiki/Hallowed-Elytra) | 
+| [Umbraphile Armor](https://github.com/Lionstar22/Terraria_Items/wiki/Umbraphile-Elytra) |
