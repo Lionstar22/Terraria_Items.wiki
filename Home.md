@@ -5,7 +5,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 
 > ⚠️ **Note:** Not all items are balanced — this plugin is focused on fun!
 
-Also check out 
+Also check out [Terraria Structures](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures), a related datapack for adding in structures from Terraria.
 ---
 
 ## Contents
