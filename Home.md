@@ -5,6 +5,7 @@ a passion project that brings items from Terraria and the Terraria Calamity Mod 
 
 > ⚠️ **Note:** Not all items are balanced — this plugin is focused on fun!
 
+Also check out 
 ---
 
 ## Contents
