@@ -1,4 +1,4 @@
-The Cobalt Shield is an accessory that provides knockback immunity from most sources, and grants +1 Armor.
+The Cobalt Shield is an accessory that provides knockback immunity from most sources, and grants +1 Armor. It can be found in either dungeons are a a reward from trial vaults.
 
 Recipe:
 
