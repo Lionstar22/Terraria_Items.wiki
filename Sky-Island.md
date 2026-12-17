@@ -1,4 +1,4 @@
-Sky Islands are a [structure](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures) found in the sky at Y levels 180 - 200. There are 4 variants and each has a chest with loot.
+Sky Islands are a [structure](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures) found in the sky at Y levels 180 - 200 above land. There are 4 variants and each has a chest with loot.
 
 | Primary Loot |
 |--------------|
