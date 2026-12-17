@@ -1,4 +1,4 @@
-Underground Cabins are a [structure](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures) found underground in or around caves. there are 2 variants and have 
+Underground Cabins are a [structure](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures) found underground in or around caves. there are 2 variants and can have various crafting stations and a chest with loot.
 
 | Primary Loot |
 |--------------|
