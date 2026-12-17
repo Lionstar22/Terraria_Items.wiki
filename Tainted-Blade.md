@@ -1,6 +1,6 @@
 The Tainted Blade is a Pre-Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that applys poison on hit.
 
-Damage: 12
+Damage: 10
 
 Recipe:
 
