@@ -1,0 +1,1 @@
+Sky Lakes are a [structure](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures) found in the sky at Y levels 180 - 200 above ocean biomes. There are 2 variants.
