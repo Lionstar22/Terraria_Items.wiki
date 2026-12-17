@@ -1,4 +1,6 @@
-The Volcano is a sword that does 15 damage and sets enemies on fire.
+The Volcano is a Pre-Hardmode melee [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that sets enemies on fire.
+
+Damage: 12
 
 Recipe:
 
