@@ -1,4 +1,4 @@
-The Handgun is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons/_edit) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). It can be found in either dungeons are a a reward from trial vaults.
+The Handgun is a [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots [bullets](https://github.com/CarsonWebb/Terraria_Items/wiki/Ammo). It can be found in either dungeons are a a reward from trial vaults.
 
 Damage: 5
 
