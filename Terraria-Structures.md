@@ -8,4 +8,4 @@ This page goes over the changes made by the **Terraria Structure** datapack - an
 
 | Structure | Location |
 |-----------|----------|
-|
+|[Underground Cabin](https://github.com/Lionstar22/Terraria_Items/wiki/Underground-Cabin) | Caves |
