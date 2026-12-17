@@ -4,6 +4,7 @@ Damage: 4
 
 <img width="80" height="80" alt="2026-12-17_17 41 33" src="https://github.com/user-attachments/assets/3010b3ee-4c6d-4720-94ba-0319ed4e8faa" />
 
+
 |Used in|
 |-------|
 |[Flaming Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Flaming-Mace)|
