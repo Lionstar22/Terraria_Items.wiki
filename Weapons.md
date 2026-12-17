@@ -5,16 +5,18 @@
 ### Pre-Hardmode Melee
 | Weapon |
 |--------|
-| [Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Mace) |
-| [Flaming Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Flaming-Mace) |
-| [Light's Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane) | 
-| [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword) | 
-| [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano) | 
-| [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) | 
-| [Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury) | |
 | [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass) | 
-| [Tainted Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Tainted-Blade) |
+| [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword) |
+| [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) | 
+| [Flaming Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Flaming-Mace) | 
 | [Ice Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Ice-Blade) | 
+| [Light's Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane) | 
+| [Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Mace) |
+| [Muramasa](https://github.com/Lionstar22/Terraria_Items/wiki/Muramasa) |
+| [Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury) | |
+| [Tainted Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Tainted-Blade) |
+| [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano) | 
+
 
 
 ### Hardmode Melee
