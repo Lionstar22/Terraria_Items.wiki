@@ -5,6 +5,8 @@
 ### Pre-Hardmode Melee
 | Weapon |
 |--------|
+| [Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Mace) |
+| [Flaming Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Flaming-Mace) |
 | [Light's Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane) | 
 | [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword) | 
 | [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano) | 
