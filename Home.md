@@ -28,5 +28,5 @@ Also check out [Terraria Structures](https://github.com/Lionstar22/Terraria_Item
 | [Rogue Mechanics](https://github.com/Lionstar22/Terraria_Items/wiki/Rogue-Mechanics) | Description of Rogue and Stealth Mechanics |
 | [Tools](https://github.com/CarsonWebb/Terraria_Items/wiki/Tools) | Utility items |
 | [Vanity](https://github.com/CarsonWebb/Terraria_Items/wiki/Vanity) | Vanity System and vanity items|
-| [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) | Melee, Ranged, and Magic weapons |
+| [Weapons](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) | Melee, Ranged, Magic, and Rogue weapons |
 
