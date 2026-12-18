@@ -6,6 +6,7 @@
 | Weapon |
 |--------|
 | [Blade of Grass](https://github.com/CarsonWebb/Terraria_Items/wiki/Blade-of-Grass) | 
+| [Blue Moon](https://github.com/Lionstar22/Terraria_Items/wiki/Blue-Moon) |
 | [Enchanted Sword](https://github.com/CarsonWebb/Terraria_Items/wiki/Enchanted-Sword) |
 | [Falcon Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Falcon-Blade) | 
 | [Flaming Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Flaming-Mace) | 
