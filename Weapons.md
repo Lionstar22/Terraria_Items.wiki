@@ -14,6 +14,7 @@
 | [Light's Bane](https://github.com/CarsonWebb/Terraria_Items/wiki/Lights-Bane) | 
 | [Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Mace) |
 | [Muramasa](https://github.com/Lionstar22/Terraria_Items/wiki/Muramasa) |
+| [Night's Edge](https://github.com/Lionstar22/Terraria_Items/wiki/Night's-Edge) |
 | [Starfury](https://github.com/CarsonWebb/Terraria_Items/wiki/Starfury) | |
 | [Tainted Blade](https://github.com/CarsonWebb/Terraria_Items/wiki/Tainted-Blade) |
 | [Volcano](https://github.com/CarsonWebb/Terraria_Items/wiki/Volcano) | 
