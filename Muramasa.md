@@ -6,4 +6,4 @@ Damage: 5
 
 |Used In|
 |-------|
-|[Nights Edge](https://github.com/Lionstar22/Terraria_Items/wiki/Night%27s-Edge/_edit)|
+|[Nights Edge](https://github.com/Lionstar22/Terraria_Items/wiki/Night's-Edge)|
