@@ -48,6 +48,7 @@
 | [Bone Throwing Knife](https://github.com/Lionstar22/Terraria_Items/wiki/Bone-Throwing-Knife) |
 | [Blood Rain Bow](https://github.com/Lionstar22/Terraria_Items/wiki/Blood-Rain-Bow) |
 | [Molten Fury](https://github.com/CarsonWebb/Terraria_Items/wiki/Molten-Fury) | 
+| [Hellwing Bow](https://github.com/Lionstar22/Terraria_Items/wiki/Hellwing-Bow) |
 | [Hoarfrost Bow](https://github.com/CarsonWebb/Terraria_Items/wiki/Hoarfrost-Bow) | 
 | [Handgun](https://github.com/CarsonWebb/Terraria_Items/wiki/Handgun) | 
 | [Sand Gun](https://github.com/CarsonWebb/Terraria_Items/wiki/Sand-Gun) |
