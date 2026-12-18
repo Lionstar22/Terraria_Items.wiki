@@ -2,7 +2,7 @@ Ruined Houses are a [structure](https://github.com/Lionstar22/Terraria_Items/wik
 
 | Primary Loot |
 |--------------|
-|[Band of Regeneration](https://github.com/Lionstar22/Terraria_Items/wiki/Band-of-Regeneration) |
+|[Flamelash](https://github.com/Lionstar22/Terraria_Items/wiki/Flamelash) |
 |[Magic Mirror](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Mirror) |
 |[Cloud in a Bottle](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Bottle) |
 |[Lava Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Lava-Charm)|
