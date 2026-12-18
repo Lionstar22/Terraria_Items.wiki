@@ -1,4 +1,8 @@
-The Amethyst Staff is a magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots an amethyst bolt.
+The Amethyst Staff is a Pre-Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that shoots a homing amethyst bolt.
+
+Damage: 5
+
+Mana: 7
 
 Recipe:
 
