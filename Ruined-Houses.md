@@ -8,7 +8,8 @@ Ruined Houses are a [structure](https://github.com/Lionstar22/Terraria_Items/wik
 |[Sunfury](https://github.com/Lionstar22/Terraria_Items/wiki/Sunfury) |
 
 
-|Secondary Loot| Amount|
-|--------------|-------|
-|Iron Ingot|1-5|
-|Arrow|3-6|
+|Secondary Loot| Amount| Chance |
+|--------------|-------|-------|
+|Gold Ingot|1-5| 100% |
+|Diamond | 1-2 | 25%|
+|Arrow|5-10|50%|
