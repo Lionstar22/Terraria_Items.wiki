@@ -9,6 +9,7 @@ This page goes over the changes made by the **Terraria Structure** datapack - an
 | Structure | Location |
 |-----------|----------|
 | [Jungle Shrine](https://github.com/Lionstar22/Terraria_Items/wiki/Jungle-Shrine) | Lush Caves |
-|[Underground Cabin](https://github.com/Lionstar22/Terraria_Items/wiki/Underground-Cabin) | Caves |
+| [Ruined House](https://github.com/Lionstar22/Terraria_Items/wiki/Ruined-Houses) | Nether |
 | [Sky Island](https://github.com/Lionstar22/Terraria_Items/wiki/Sky-Island)| Sky above land |
 |[Sky Lake](https://github.com/Lionstar22/Terraria_Items/wiki/Sky-Lakes) | Sky above oceans |
+|[Underground Cabin](https://github.com/Lionstar22/Terraria_Items/wiki/Underground-Cabin) | Caves |
