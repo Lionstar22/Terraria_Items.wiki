@@ -3,10 +3,10 @@ Ruined Houses are a [structure](https://github.com/Lionstar22/Terraria_Items/wik
 | Primary Loot |
 |--------------|
 |[Flamelash](https://github.com/Lionstar22/Terraria_Items/wiki/Flamelash) |
-|[Magic Mirror](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Mirror) |
-|[Cloud in a Bottle](https://github.com/Lionstar22/Terraria_Items/wiki/Cloud-in-a-Bottle) |
-|[Lava Charm](https://github.com/Lionstar22/Terraria_Items/wiki/Lava-Charm)|
-|[Mace](https://github.com/Lionstar22/Terraria_Items/wiki/Mace)|
+|[Flower of Fire](https://github.com/Lionstar22/Terraria_Items/wiki/Flower-of-Fire) |
+|[Hellwing Bow](https://github.com/Lionstar22/Terraria_Items/wiki/Hellwing-Bow) |
+|[Sunfury](https://github.com/Lionstar22/Terraria_Items/wiki/Sunfury) |
+
 
 |Secondary Loot| Amount|
 |--------------|-------|
