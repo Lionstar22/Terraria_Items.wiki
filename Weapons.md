@@ -82,6 +82,7 @@
 | [Diamond Staff](https://github.com/Lionstar22/Terraria_Items/wiki/Diamond-Staff) |
 | [Emerald Staff](https://github.com/Lionstar22/Terraria_Items/wiki/Emerald-Staff) |
 | [Flamelash](https://github.com/Lionstar22/Terraria_Items/wiki/Flamelash) |
+| [Flower of Fire](https://github.com/Lionstar22/Terraria_Items/wiki/Flower-of-Fire) |
 | [Magic Missile](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Missile) |
 | [Ruby Staff](https://github.com/CarsonWebb/Terraria_Items/wiki/Ruby-Staff) | 
 | [Thunder Zapper](https://github.com/CarsonWebb/Terraria_Items/wiki/Thunder-Zapper) | 
