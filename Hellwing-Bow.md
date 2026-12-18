@@ -1,6 +1,6 @@
 > ⚠️ This item is exclusive to [Terraria Structures](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures)
 
-The Hellwing Bow is a Pre-Hardmode ranged[weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that rapidly fire a wide spread of Hellwing Bats. It can be found as loot in the locked chests in the [Ruined Houses](https://github.com/Lionstar22/Terraria_Items/wiki/Ruined-Houses).
+The Hellwing Bow is a Pre-Hardmode ranged [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that rapidly fire a wide spread of Hellwing Bats. It can be found as loot in the locked chests in the [Ruined Houses](https://github.com/Lionstar22/Terraria_Items/wiki/Ruined-Houses).
 
 Damage: 8
 
