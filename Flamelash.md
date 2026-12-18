@@ -1,4 +1,4 @@
-> ⚠️ This item is exclusive to [Terraria Structures](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures) and can not be found elsewhere in survival
+> ⚠️ This item is exclusive to [Terraria Structures](https://github.com/Lionstar22/Terraria_Items/wiki/Terraria-Structures)
 
 The Flamelash is a Pre-Hardmode magic [weapon](https://github.com/CarsonWebb/Terraria_Items/wiki/Weapons) that fires a controllable projectile that can hit 2 times and has a 50% chance to set targets on fire. It can be found as loot in the locked chests in the [Ruined Houses](https://github.com/Lionstar22/Terraria_Items/wiki/Ruined-Houses).
 
