@@ -11,7 +11,7 @@ which can be opened with `/ti accessory`.
 
 | Accessory | Description | Obtainable Pre-Hardmode |
 |-----------|-------------|:-----------:|
-| [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) | Provides speed boost| ✅ |
+| [Aglet](https://github.com/CarsonWebb/Terraria_Items/wiki/Aglet) |Increases movement speed| ✅ |
 | [Amber Horseshoe Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Amber-Horseshoe-Balloon) | Increased Jump Height, negates fall damage, regen when damaged| ✅ |
 | [Blizzard in a Balloon](https://github.com/Lionstar22/Terraria_Items/wiki/Blizzard-in-a-Balloon) | Increased Jump Height + Double jump | ✅ |
 | [Blizzard in a Bottle](https://github.com/CarsonWebb/Terraria_Items/wiki/Blizzard-in-a-Bottle) |Allows for double jump |✅ |
