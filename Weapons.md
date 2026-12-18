@@ -100,6 +100,7 @@
 | [Life Drain](https://github.com/Lionstar22/Terraria_Items/wiki/Life-Drain)|
 | [Crystal Storm](https://github.com/CarsonWebb/Terraria_Items/wiki/Crystal-Storm) | 
 | [Magic Daggers](https://github.com/Lionstar22/Terraria_Items/wiki/Magic-Dagger) |
+| [ Rainbow Rod](https://github.com/Lionstar22/Terraria_Items/wiki/Rainbow-Rod) |
 </details>
 
 <details>
